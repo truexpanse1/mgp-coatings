@@ -15,6 +15,7 @@ interface Project {
   title: string;
   location: string;
   images: GalleryImage[];
+  externalUrl?: string;
 }
 
 interface Category {
@@ -126,56 +127,80 @@ export default function GalleryGrid({ categories }: GalleryGridProps) {
               exit={{ opacity: 0, y: -10 }}
               transition={{ duration: 0.3 }}
             >
-              {filteredCategories.map((cat) => (
+              {filteredCategories.map((cat) => {
+                const isCompanyCam = cat.slug === "company-cam";
+                return (
                 <div key={cat.slug} className="mt-12 first:mt-8">
                   <FadeIn>
                     <h2 className="font-playfair text-2xl md:text-3xl text-cream mb-2">
                       {cat.category}
                     </h2>
-                    <div className="gold-line mb-8" />
+                    <div className="gold-line mb-4" />
+                    {isCompanyCam && (
+                      <p className="text-cream/60 text-sm max-w-2xl mb-8 leading-relaxed">
+                        Live project galleries straight from the field — the latest six jobs our crew has documented on CompanyCam, embedded here in real time. Tap any project to see the full photo set.
+                      </p>
+                    )}
+                    {!isCompanyCam && <div className="mb-4" />}
                   </FadeIn>
 
-                  {cat.projects.map((project) => (
-                    <div key={project.title} className="mb-12">
-                      <FadeIn>
-                        <div className="flex items-center gap-3 mb-4">
-                          <h3 className="font-montserrat text-xs uppercase tracking-[0.15em] text-gold font-bold">
-                            {project.title}
-                          </h3>
-                          <span className="flex items-center gap-1 text-cream/40 text-xs">
-                            <MapPin size={12} />
-                            {project.location}
-                          </span>
-                        </div>
-                      </FadeIn>
-
-                      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-                        {project.images.map((img, imgIdx) => (
-                          <FadeIn key={img.src} delay={imgIdx * 0.05}>
-                            <button
-                              onClick={() => openLightbox(project, imgIdx)}
-                              className="group relative aspect-[4/3] rounded-lg overflow-hidden w-full cursor-pointer focus:outline-none focus:ring-2 focus:ring-gold/50"
-                            >
-                              <Image
-                                src={img.src}
-                                alt={img.alt}
-                                fill
-                                className="object-cover group-hover:scale-105 transition-transform duration-700"
-                                sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                              />
-                              <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/40 transition-colors duration-300 flex items-center justify-center">
-                                <span className="font-montserrat text-[10px] uppercase tracking-[0.15em] text-cream opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-primary/60 backdrop-blur-sm px-3 py-1.5 rounded-full">
-                                  View
-                                </span>
-                              </div>
-                            </button>
-                          </FadeIn>
-                        ))}
+                  {isCompanyCam ? (
+                    <FadeIn>
+                      <div className="rounded-lg overflow-hidden border border-white/10 bg-gradient-to-br from-primary via-primary to-black">
+                        <iframe
+                          src="https://trusty.app/embed/website-gallery/8151a7c1-7282-4e5e-9297-02bce3272eab?limit=6"
+                          title="MGP Coatings — Recent Project Photos"
+                          loading="lazy"
+                          allow="fullscreen"
+                          className="w-full"
+                          style={{ height: "780px", border: 0, background: "transparent" }}
+                        />
                       </div>
-                    </div>
-                  ))}
+                    </FadeIn>
+                  ) : (
+                    cat.projects.map((project) => (
+                      <div key={project.title} className="mb-12">
+                        <FadeIn>
+                          <div className="flex items-center gap-3 mb-4">
+                            <h3 className="font-montserrat text-xs uppercase tracking-[0.15em] text-gold font-bold">
+                              {project.title}
+                            </h3>
+                            <span className="flex items-center gap-1 text-cream/40 text-xs">
+                              <MapPin size={12} />
+                              {project.location}
+                            </span>
+                          </div>
+                        </FadeIn>
+
+                        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+                          {project.images.map((img, imgIdx) => (
+                            <FadeIn key={img.src} delay={imgIdx * 0.05}>
+                              <button
+                                onClick={() => openLightbox(project, imgIdx)}
+                                className="group relative aspect-[4/3] rounded-lg overflow-hidden w-full cursor-pointer focus:outline-none focus:ring-2 focus:ring-gold/50"
+                              >
+                                <Image
+                                  src={img.src}
+                                  alt={img.alt}
+                                  fill
+                                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                                />
+                                <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/40 transition-colors duration-300 flex items-center justify-center">
+                                  <span className="font-montserrat text-[10px] uppercase tracking-[0.15em] text-cream opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-primary/60 backdrop-blur-sm px-3 py-1.5 rounded-full">
+                                    View
+                                  </span>
+                                </div>
+                              </button>
+                            </FadeIn>
+                          ))}
+                        </div>
+                      </div>
+                    ))
+                  )}
                 </div>
-              ))}
+                );
+              })}
             </motion.div>
           </AnimatePresence>
         </div>
