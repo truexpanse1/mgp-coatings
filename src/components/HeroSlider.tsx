@@ -12,6 +12,7 @@ const slides = [
     // Commercial (Don 12-02): stock photo (Pexels 20425755, free license), so the alt stays general, never "MGP project".
     image: "/images/heroes/commercial-hangar.jpg",
     alt: "High-gloss commercial floor coating in an aircraft hangar",
+    dim: 0.35, // bright white hangar: darken so the gold headline stays readable
   },
   {
     image: "/images/heroes/pool-deck.jpg",
@@ -21,6 +22,7 @@ const slides = [
     // Commercial (Don 12-02): stock photo (Pexels 36230779, free license), alt stays general.
     image: "/images/heroes/commercial-warehouse.jpg",
     alt: "Seamless commercial floor coating in a large warehouse",
+    dim: 0.45, // bright back wall washed out the gold "SURFACES." (live check 12-02)
   },
   {
     image: "/images/heroes/patio.jpg",
@@ -60,6 +62,9 @@ export default function HeroSlider() {
               backgroundImage: `url(${slides[current].image})`,
             }}
           />
+          {"dim" in slides[current] && (
+            <div className="absolute inset-0 bg-black" style={{ opacity: (slides[current] as { dim?: number }).dim }} />
+          )}
         </motion.div>
       </AnimatePresence>
 
