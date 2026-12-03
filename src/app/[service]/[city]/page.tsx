@@ -87,6 +87,21 @@ export default async function CityServicePage({ params }: PageProps) {
     notFound();
   }
 
+  // City-specific FAQ (2026-12-02): every city × service page used to emit the
+  // same service FAQ in schema only, with nothing visible. Now each page leads
+  // with its own Q&A, shows it on the page, and uses the same list in FAQPage.
+  const isHome = city.slug === "atascadero";
+  const cityFaqs: { q: string; a: string }[] = [
+    {
+      q: `Do you install ${service.title.toLowerCase()} in ${city.name}?`,
+      a: isHome
+        ? `Yes. MGP Coatings is based in Atascadero and installs ${service.title.toLowerCase()} all over town, including ${city.neighborhoods.slice(0, 4).join(", ")}. Estimates are free and done on-site.`
+        : `Yes. MGP Coatings is based in Atascadero and installs ${service.title.toLowerCase()} throughout ${city.name}, including ${city.neighborhoods.slice(0, 4).join(", ")}. Estimates are free and done on-site.`,
+    },
+    ...((city as { faqs?: { q: string; a: string }[] }).faqs ?? []),
+    ...service.faqs.slice(0, 2),
+  ];
+
   const cityReviews = reviewsData.filter((r) => r.city === city.name).slice(0, 2);
   // Not one review in the pool names a city, so a fallback selection must never
   // be presented as local — the heading below switches when it isn't. Rotate the
@@ -111,7 +126,7 @@ export default async function CityServicePage({ params }: PageProps) {
         url={pageUrl}
         areaServedCity={city.name}
       />
-      <FAQPageJsonLd faqs={service.faqs} />
+      <FAQPageJsonLd faqs={cityFaqs} />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://mgpcoatings.solutions/" },
@@ -316,6 +331,28 @@ export default async function CityServicePage({ params }: PageProps) {
         </div>
       </section>
       )}
+
+      {/* ===== CITY FAQ (visible; same list as the FAQPage schema) ===== */}
+      <section className="bg-primary py-20">
+        <div className="max-w-3xl mx-auto px-6">
+          <FadeIn>
+            <div className="text-center mb-10">
+              <SectionLabel label="FAQ" />
+              <h2 className="font-playfair text-3xl md:text-4xl text-cream mt-3">
+                {service.title} in {city.name}: Common Questions
+              </h2>
+            </div>
+            <div className="space-y-6">
+              {cityFaqs.map((f, i) => (
+                <div key={i} className="bg-surface rounded-xl p-6 border border-white/5">
+                  <h3 className="font-playfair text-xl text-gold mb-2">{f.q}</h3>
+                  <p className="text-cream/80 leading-relaxed">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </FadeIn>
+        </div>
+      </section>
 
       {/* ===== OFFER + CTA ===== */}
       <section id="estimate-form" className="bg-primary py-24">

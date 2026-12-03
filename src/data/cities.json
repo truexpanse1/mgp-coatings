@@ -5,7 +5,7 @@
     "shortName": "SLO",
     "county": "San Luis Obispo County",
     "population": "47,500",
-    "intro": "San Luis Obispo homeowners and businesses trust MGP Coatings to deliver durable, beautiful surface transformations that hold up to the Central Coast climate. From historic homes near downtown to new builds in Edna Valley and Los Verdes, we have completed hundreds of coating projects across the city.",
+    "intro": "San Luis Obispo homeowners and businesses want surfaces that hold up to the Central Coast climate. From historic homes near downtown to newer builds in Edna Valley and Los Verdes, MGP Coatings installs coating systems built for the city's mix of coastal fog and inland sun.",
     "neighborhoods": [
       "Downtown SLO",
       "Edna Valley",
@@ -15,10 +15,20 @@
       "Foothill",
       "Country Club"
     ],
-    "localContext": "As the county seat and home to Cal Poly, San Luis Obispo sees a steady mix of homeowners, faculty, and business owners who want professional results without the hassle of replacement. Our coatings outperform DIY kits and traditional epoxy, especially in coastal humidity.",
-    "responseTime": "Same-day estimates available across SLO city limits",
+    "localContext": "As the county seat and home to Cal Poly, San Luis Obispo sees a steady mix of homeowners, faculty, and business owners who want professional results without the hassle of replacement. We test every slab for moisture before coating, which matters in coastal humidity.",
+    "responseTime": "Free on-site estimates across San Luis Obispo",
     "lat": 35.2828,
-    "lng": -120.6596
+    "lng": -120.6596,
+    "faqs": [
+      {
+        "q": "How do floor coatings hold up in San Luis Obispo's weather?",
+        "a": "San Luis Obispo gets marine fog and humidity as well as strong inland sun. We test every slab for moisture and use a moisture vapor barrier primer when it's needed, and sun-exposed surfaces get a UV-stable topcoat that won't yellow."
+      },
+      {
+        "q": "Do you coat floors for San Luis Obispo businesses as well as homes?",
+        "a": "Yes. Along with garages and patios, we coat commercial floors in San Luis Obispo, including shops, showrooms, warehouses and back-of-house spaces, and we can work in sections so a business stays open."
+      }
+    ]
   },
   {
     "slug": "paso-robles",
@@ -26,7 +36,7 @@
     "shortName": "Paso",
     "county": "San Luis Obispo County",
     "population": "31,500",
-    "intro": "Paso Robles is wine country, ranch country, and home to some of the most ambitious custom builds in San Luis Obispo County. MGP Coatings has installed garage floors, patio coatings, and epoxy systems for homeowners across Paso — from downtown bungalows to wine-country estates on the east side.",
+    "intro": "Paso Robles is wine country, ranch country, and home to some of the most ambitious custom builds in San Luis Obispo County. MGP Coatings installs garage floor, patio and epoxy floor coatings for homes and businesses across Paso, from downtown bungalows to properties out in wine country.",
     "neighborhoods": [
       "Downtown Paso",
       "Vineyard Drive corridor",
@@ -36,10 +46,20 @@
       "Estrella Road",
       "Adelaida"
     ],
-    "localContext": "Paso Robles temperatures swing dramatically — over 100°F in summer and freezing in winter. Our polyaspartic and high-build epoxy systems are specifically chosen to handle that thermal cycling without cracking, peeling, or delaminating. Wine cellar floors and tasting room patios are a specialty.",
-    "responseTime": "Estimates within 48 hours throughout Paso Robles and the surrounding wine country",
+    "localContext": "Paso Robles temperatures swing dramatically — over 100°F in summer and freezing in winter. Careful prep is what keeps a coating attached through that thermal cycling: diamond grinding, crack repair, and a system matched to the space.",
+    "responseTime": "Free on-site estimates throughout Paso Robles and the surrounding wine country",
     "lat": 35.6266,
-    "lng": -120.6910
+    "lng": -120.691,
+    "faqs": [
+      {
+        "q": "Will a floor coating hold up to Paso Robles summer heat?",
+        "a": "Paso Robles summers regularly pass 100°F and winter nights can freeze. Prep is what keeps a coating attached through those swings: we diamond-grind every slab and fill cracks with polyurea filler before coating, and sun-exposed surfaces get a UV-stable topcoat."
+      },
+      {
+        "q": "Do you coat commercial and production floors in Paso Robles?",
+        "a": "Yes. We coat commercial floors, including shops, warehouses and production spaces. Matt scopes every commercial job in person, and we can work in sections to keep a business running."
+      }
+    ]
   },
   {
     "slug": "atascadero",
@@ -47,7 +67,7 @@
     "shortName": "Atascadero",
     "county": "San Luis Obispo County",
     "population": "30,500",
-    "intro": "Atascadero is a community of pride-of-ownership homeowners — and pride of ownership starts with the surfaces people see first. MGP Coatings is the trusted choice in Atascadero for garage floor coatings, patio transformations, and coatings built to last.",
+    "intro": "Atascadero is a community of pride-of-ownership homeowners — and pride of ownership starts with the surfaces people see first. MGP Coatings is based in Atascadero and installs garage floor coatings, patio coatings and epoxy floors across town.",
     "neighborhoods": [
       "Downtown Atascadero",
       "Lake Park",
@@ -56,10 +76,20 @@
       "Santa Rosa Road",
       "Eagle Ranch"
     ],
-    "localContext": "Atascadero residents care deeply about maintaining their property values. A coated garage floor or refreshed patio can add thousands to a home's perceived value with one weekend of work. We have completed projects all across Atascadero.",
-    "responseTime": "Free estimates throughout Atascadero — usually within 48 hours",
+    "localContext": "Atascadero residents care deeply about maintaining their property values. Our shop is on El Camino Real in Atascadero, so local estimates are close to home.",
+    "responseTime": "Free on-site estimates throughout Atascadero",
     "lat": 35.4894,
-    "lng": -120.6707
+    "lng": -120.6707,
+    "faqs": [
+      {
+        "q": "Where is MGP Coatings located?",
+        "a": "Our address is 8810 El Camino Real, Atascadero, CA 93422, the address on our California contractor license (#1061424). Atascadero is our home base."
+      },
+      {
+        "q": "Do you also coat driveways and pool decks in Atascadero?",
+        "a": "Yes. Besides garage floors, patios and epoxy flooring, we coat driveways and pool decks across Atascadero, from Lake Park to Eagle Ranch."
+      }
+    ]
   },
   {
     "slug": "morro-bay",
@@ -67,7 +97,7 @@
     "shortName": "Morro Bay",
     "county": "San Luis Obispo County",
     "population": "10,500",
-    "intro": "Morro Bay's coastal climate is brutal on bare concrete. Salt air, marine fog, and constant moisture eat away at unprotected surfaces year after year. MGP Coatings installs marine-tough coating systems specifically chosen to handle Morro Bay's environment — and they last.",
+    "intro": "Morro Bay's coastal climate is hard on bare concrete. Salt air, marine fog and constant moisture wear on unprotected surfaces year after year. MGP Coatings installs coating systems matched to that environment, starting with a moisture test on every slab.",
     "neighborhoods": [
       "Embarcadero",
       "North Morro Bay",
@@ -75,10 +105,20 @@
       "Morro Heights",
       "Atascadero Road"
     ],
-    "localContext": "Coastal coating projects require materials that can handle UV, salt, humidity, and temperature swings. We specify polyaspartic and chemically-resistant epoxy systems that hold up in marine environments where standard coatings fail within a year.",
-    "responseTime": "Free coastal estimates throughout Morro Bay and Cayucos",
+    "localContext": "Coastal coating projects have to handle UV, salt air, humidity and temperature swings. We test for moisture, use a vapor barrier primer when the slab needs it, and finish sun-exposed floors with a UV-stable topcoat.",
+    "responseTime": "Free on-site estimates throughout Morro Bay and Cayucos",
     "lat": 35.3658,
-    "lng": -120.8499
+    "lng": -120.8499,
+    "faqs": [
+      {
+        "q": "Can a coating handle Morro Bay's salt air and fog?",
+        "a": "Coastal slabs see moisture, salt air and UV. We test for moisture and use a moisture vapor barrier primer when the slab needs it, and our polyaspartic topcoat is chemical resistant and UV stable. Rinse salt and sand off now and then; the seamless surface makes that easy."
+      },
+      {
+        "q": "Do you also work in Cayucos and Los Osos?",
+        "a": "Yes. We serve Morro Bay, Cayucos and Los Osos, along with the rest of San Luis Obispo County."
+      }
+    ]
   },
   {
     "slug": "templeton",
@@ -86,7 +126,7 @@
     "shortName": "Templeton",
     "county": "San Luis Obispo County",
     "population": "8,000",
-    "intro": "Templeton is small, tight-knit, and full of homeowners who do not settle. When Templeton residents want their garage, patio, or epoxy floor done right the first time, they call MGP Coatings. Matt has been serving Templeton for years and stands behind every job.",
+    "intro": "Templeton is small, tight-knit, and full of homeowners who do not settle. When Templeton residents want their garage, patio, or epoxy floor done right the first time, MGP Coatings is just down the road in Atascadero, and Matt oversees every job.",
     "neighborhoods": [
       "Old Templeton",
       "Vineyard Drive",
@@ -94,9 +134,19 @@
       "Las Tablas",
       "South Main Street"
     ],
-    "localContext": "Templeton sits in the same thermal cycling zone as Paso Robles, so we use the same robust polyaspartic systems here. Many of our Templeton clients are long-time residents who refer their friends and neighbors after seeing our work in person.",
-    "responseTime": "Free estimates throughout Templeton — usually within 48 hours",
+    "localContext": "Templeton shares the inland North County climate with Paso Robles: hot, dry summers and cold winter nights. Good prep and a UV-stable topcoat on sun-exposed surfaces are what count here.",
+    "responseTime": "Free on-site estimates throughout Templeton",
     "lat": 35.5494,
-    "lng": -120.7060
+    "lng": -120.706,
+    "faqs": [
+      {
+        "q": "Is Templeton in your regular service area?",
+        "a": "Yes. Templeton sits between our Atascadero base and Paso Robles, so it's in our regular service area, from Old Templeton to Vineyard Drive and Las Tablas."
+      },
+      {
+        "q": "How do coatings handle Templeton's hot summers?",
+        "a": "Inland heat and sun are hard on bare concrete and on cheap coatings. We diamond-grind every slab so the coating can grip, fill cracks before coating, and use a UV-stable topcoat on sun-exposed surfaces so the color won't yellow."
+      }
+    ]
   }
 ]
