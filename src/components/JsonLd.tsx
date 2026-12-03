@@ -345,6 +345,7 @@ export function ArticleJsonLd({
   title,
   description,
   datePublished,
+  dateModified,
   author,
   image,
   url,
@@ -352,6 +353,7 @@ export function ArticleJsonLd({
   title: string;
   description: string;
   datePublished: string;
+  dateModified?: string;
   author: string;
   image?: string;
   url: string;
@@ -362,7 +364,7 @@ export function ArticleJsonLd({
     headline: title,
     description,
     datePublished,
-    dateModified: datePublished,
+    dateModified: dateModified ?? datePublished,
     author: {
       "@type": "Person",
       name: author,

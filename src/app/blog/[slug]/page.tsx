@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { Clock, ArrowLeft, Calendar, User } from "lucide-react";
 import posts from "@/data/posts.json";
 import services from "@/data/services.json";
-import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/JsonLd";
+import { ArticleJsonLd, BreadcrumbJsonLd, FAQPageJsonLd } from "@/components/JsonLd";
 import FadeIn from "@/components/FadeIn";
 import IrresistibleOffer from "@/components/IrresistibleOffer";
 import RelatedLinks from "@/components/RelatedLinks";
@@ -18,13 +18,28 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
+// Content blocks. "answer" is the direct answer box at the top of a guide
+// (the passage AI answers quote); "ul" and "table" carry comparisons.
+type Block =
+  | { type: "h2" | "h3" | "p" | "answer"; text: string }
+  | { type: "ul"; items: string[] }
+  | { type: "link"; text: string; href: string; label: string }
+  | { type: "table"; caption?: string; headers: string[]; rows: string[][] };
+type Source = { label: string; url: string };
+type PostExtras = {
+  dateModified?: string;
+  faqs?: { q: string; a: string }[];
+  sources?: Source[];
+};
+
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const post = posts.find((p) => p.slug === slug);
   if (!post) return { title: "Not Found" };
   const pageUrl = `https://mgpcoatings.solutions/blog/${slug}/`;
   return {
-    title: `${post.title} | MGP Coatings Blog`,
+    // absolute: the root layout's "%s | MGP Coatings" template would double the brand
+    title: { absolute: `${post.title} | MGP Coatings` },
     description: post.description,
     openGraph: {
       title: post.title,
@@ -52,6 +67,8 @@ export default async function BlogPostPage({ params }: PageProps) {
   if (!post) notFound();
 
   const relatedService = services.find((s) => s.slug === post.relatedService);
+  const extras = post as unknown as PostExtras;
+  const blocks = post.content as unknown as Block[];
   const pageUrl = `https://mgpcoatings.solutions/blog/${slug}/`;
 
   return (
@@ -60,10 +77,12 @@ export default async function BlogPostPage({ params }: PageProps) {
         title={post.title}
         description={post.description}
         datePublished={post.datePublished}
+        dateModified={extras.dateModified}
         author={post.author}
         image={post.image}
         url={pageUrl}
       />
+      {extras.faqs && extras.faqs.length > 0 && <FAQPageJsonLd faqs={extras.faqs} />}
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://mgpcoatings.solutions/" },
@@ -130,7 +149,73 @@ export default async function BlogPostPage({ params }: PageProps) {
         <div className="max-w-3xl mx-auto px-6">
           <FadeIn>
             <div className="prose-mgp">
-              {post.content.map((block, i) => {
+              {blocks.map((block, i) => {
+                if (block.type === "answer") {
+                  return (
+                    <div key={i} className="border-l-4 border-gold bg-surface/60 rounded-r-xl px-6 py-5 mb-8">
+                      <p className="font-montserrat text-[10px] uppercase tracking-[0.2em] text-gold font-bold mb-2">
+                        The Short Answer
+                      </p>
+                      <p className="text-cream text-base md:text-lg leading-relaxed">{block.text}</p>
+                    </div>
+                  );
+                }
+                if (block.type === "link") {
+                  return (
+                    <p key={i} className="text-cream/85 text-base md:text-lg leading-relaxed mb-5">
+                      {block.text}{" "}
+                      <Link href={block.href} className="text-gold underline underline-offset-4 hover:text-gold/80">
+                        {block.label}
+                      </Link>
+                    </p>
+                  );
+                }
+                if (block.type === "ul") {
+                  return (
+                    <ul key={i} className="list-disc pl-6 mb-6 space-y-2 text-cream/85 text-base md:text-lg leading-relaxed">
+                      {block.items.map((item, j) => (
+                        <li key={j}>{item}</li>
+                      ))}
+                    </ul>
+                  );
+                }
+                if (block.type === "table") {
+                  return (
+                    <div key={i} className="overflow-x-auto mb-8 rounded-xl border border-gold/20">
+                      <table className="w-full text-left text-sm md:text-base">
+                        {block.caption && (
+                          <caption className="text-left text-cream/60 text-xs px-4 pt-3 pb-1">{block.caption}</caption>
+                        )}
+                        <thead className="bg-surface">
+                          <tr>
+                            {block.headers.map((h, j) => (
+                              <th key={j} scope="col" className="px-4 py-3 font-montserrat text-xs uppercase tracking-wider text-gold">
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {block.rows.map((row, r) => (
+                            <tr key={r} className="border-t border-white/5 align-top">
+                              {row.map((cell, c) =>
+                                c === 0 ? (
+                                  <th key={c} scope="row" className="px-4 py-3 text-cream font-semibold">
+                                    {cell}
+                                  </th>
+                                ) : (
+                                  <td key={c} className="px-4 py-3 text-cream/80">
+                                    {cell}
+                                  </td>
+                                )
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  );
+                }
                 if (block.type === "h2") {
                   return (
                     <h2
@@ -162,6 +247,35 @@ export default async function BlogPostPage({ params }: PageProps) {
               })}
             </div>
           </FadeIn>
+
+          {extras.faqs && extras.faqs.length > 0 && (
+            <section className="mt-14">
+              <h2 className="font-playfair text-3xl md:text-4xl text-cream mb-6 leading-tight">Frequently Asked Questions</h2>
+              <div className="space-y-6">
+                {extras.faqs.map((f, i) => (
+                  <div key={i}>
+                    <h3 className="font-playfair text-xl text-gold mb-2">{f.q}</h3>
+                    <p className="text-cream/85 leading-relaxed">{f.a}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {extras.sources && extras.sources.length > 0 && (
+            <section className="mt-12 border-t border-white/10 pt-6">
+              <h2 className="font-montserrat text-xs uppercase tracking-[0.2em] text-gold font-bold mb-3">Sources</h2>
+              <ol className="list-decimal pl-5 space-y-1.5 text-cream/70 text-sm">
+                {extras.sources.map((s, i) => (
+                  <li key={i}>
+                    <a href={s.url} target="_blank" rel="noopener" className="underline hover:text-gold">
+                      {s.label}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )}
 
           {/* Related service CTA */}
           {relatedService && (
