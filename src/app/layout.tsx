@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | MGP Coatings",
   },
   description:
-    "30+ years of professional concrete coatings, epoxy flooring, and epoxy countertops across San Luis Obispo County. Garage floors, pool decks, patios, driveways. Most projects completed in 1-2 days. Free on-site estimate. Call (805) 952-5301.",
+    "Polyaspartic and polyurea concrete coatings across San Luis Obispo County: garage floors, pool decks, patios, driveways and commercial floors. Most installs take 1-2 days. Call (805) 952-5301.",
   keywords: [
     "concrete coatings san luis obispo",
     "epoxy flooring slo county",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "MGP Coatings | Premium Concrete Coatings in SLO County",
     description:
-      "Transform your surfaces with 30+ years of professional coating expertise. Garage floors, pool decks, patios, and more. Call (805) 952-5301.",
+      "Polyaspartic floor coatings for garages, pool decks, patios, driveways and commercial floors across SLO County. CA License #1061424. Call (805) 952-5301.",
     url: siteUrl,
     siteName: "MGP Coatings",
     type: "website",
@@ -88,7 +88,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "MGP Coatings | Premium Concrete Coatings in SLO County",
     description:
-      "Transform your surfaces with 30+ years of professional coating expertise. Call (805) 952-5301.",
+      "Polyaspartic floor coatings across SLO County. CA License #1061424. Call (805) 952-5301.",
     images: ["/images/og-image.jpg"],
   },
   robots: {

@@ -3,6 +3,11 @@ import Link from "next/link";
 import { Check, Phone, Shield, Award, Star } from "lucide-react";
 import EstimateFormLP from "@/components/lp/EstimateFormLP";
 import LeadMagnetForm from "@/components/lp/LeadMagnetForm";
+import googleReviews from "@/data/google-reviews.json";
+
+// Review count comes from the same data file the site-wide Reviews block and
+// JSON-LD read, so one update keeps every page consistent (no hard-coded counts).
+const REVIEW_TOTAL = (googleReviews as { total?: number }).total ?? 0;
 
 interface Bonus {
   name: string;
@@ -148,13 +153,13 @@ export default function LandingPage({ data }: { data: LandingPageData }) {
           <div>
             <div className="font-playfair text-3xl text-gold">5.0★</div>
             <div className="text-xs uppercase tracking-wider text-cream/60">
-              94 Google Reviews
+              {REVIEW_TOTAL > 0 ? `${REVIEW_TOTAL} Google Reviews` : "Google Rating"}
             </div>
           </div>
           <div>
-            <div className="font-playfair text-3xl text-gold">30+</div>
+            <div className="font-playfair text-3xl text-gold">2019</div>
             <div className="text-xs uppercase tracking-wider text-cream/60">
-              Years Experience
+              CA Licensed Since
             </div>
           </div>
           <div>
@@ -335,11 +340,11 @@ export default function LandingPage({ data }: { data: LandingPageData }) {
               <div className="space-y-3 text-cream/90">
                 <div className="flex items-center gap-3">
                   <Award className="text-gold" size={20} />
-                  <span>30+ years. Licensed #1061424.</span>
+                  <span>Licensed since 2019. CA #1061424.</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Star className="text-gold fill-gold" size={20} />
-                  <span>101 five-star Google reviews.</span>
+                  <span>5.0 stars from {REVIEW_TOTAL} Google reviews.</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Shield className="text-gold" size={20} />
@@ -389,7 +394,7 @@ export default function LandingPage({ data }: { data: LandingPageData }) {
       <section className="py-16 lg:py-20 bg-gradient-to-b from-surface to-primary border-t border-gold/20">
         <div className="max-w-3xl mx-auto px-4 text-center">
           <h2 className="font-playfair text-3xl sm:text-4xl text-cream mb-4">
-            Done in 1-2 days. We stand behind our work. 101 five-star reviews.
+            Done in 1-2 days. We stand behind our work. Rated 5.0 on Google.
           </h2>
           <p className="text-cream/80 mb-8 text-lg">
             Book your free in-home consultation today before this month&apos;s slots run out.

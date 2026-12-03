@@ -10,7 +10,7 @@ import CTASection from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "Coatings Blog | Tips, Guides & Resources | MGP Coatings",
   description:
-    "Expert articles on garage floor coatings, pool decks, and epoxy flooring from MGP Coatings — 30+ years of Central Coast experience.",
+    "Guides on polyaspartic garage floor coatings, pool decks, epoxy vs polyaspartic, and concrete coating costs from MGP Coatings in San Luis Obispo County.",
   keywords: [
     "concrete coating blog",
     "garage floor tips",
@@ -23,14 +23,14 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://mgpcoatings.solutions/blog/",
     title: "Coatings Blog | MGP Coatings",
-    description: "Expert articles on garage floor coatings, pool decks, and epoxy flooring — 30+ years of Central Coast experience.",
+    description: "Guides on polyaspartic garage floors, pool decks and concrete coatings from MGP Coatings, SLO County.",
     siteName: "MGP Coatings",
     images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "MGP Coatings blog — concrete coating tips and guides" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Coatings Blog | MGP Coatings",
-    description: "Expert articles on concrete coatings from 30+ years of experience.",
+    description: "Concrete coating guides from MGP Coatings, SLO County.",
     images: ["/images/og-image.jpg"],
   },
   alternates: { canonical: "https://mgpcoatings.solutions/blog/" },
@@ -47,7 +47,7 @@ export default function BlogIndexPage() {
               Coating Insights
             </h1>
             <p className="text-cream/70 text-lg mt-4 max-w-2xl">
-              Real-world tips, guides, and resources from 30+ years of professional coating experience across San Luis Obispo County.
+              Real-world tips, guides, and resources from an owner-run coating company in San Luis Obispo County.
             </p>
           </FadeIn>
         </div>

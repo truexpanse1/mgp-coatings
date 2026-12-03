@@ -20,7 +20,7 @@ export default function Footer() {
             </Link>
             <p className="mt-4 text-muted text-sm leading-relaxed">
               Premium concrete coatings and epoxy flooring services across
-              San Luis Obispo County. 30+ years of transforming surfaces.
+              San Luis Obispo County. Polyurea base, polyaspartic top.
             </p>
           </div>
 

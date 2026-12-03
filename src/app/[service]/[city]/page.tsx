@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const title = `${service.title} in ${city.name}, CA | MGP Coatings`;
-  const description = `Premium ${service.title.toLowerCase()} for ${city.name} homeowners and businesses. 30+ years of experience. Free on-site estimate. Call (805) 952-5301.`;
+  const description = `Premium ${service.title.toLowerCase()} for ${city.name} homeowners and businesses. Polyurea base, polyaspartic top. Licensed CA #1061424. Free on-site estimate. Call (805) 952-5301.`;
 
   const pageUrl = `https://mgpcoatings.solutions/${serviceSlug}/${citySlug}/`;
 
@@ -323,7 +323,7 @@ export default async function CityServicePage({ params }: PageProps) {
                   Free On-Site Estimate
                 </h2>
                 <p className="text-muted mt-4 leading-relaxed text-lg">
-                  Tell us about your project and we&apos;ll get back to you within 24 hours with a transparent quote. No pressure. No obligation. Just an honest assessment from a craftsman with 30+ years of local experience.
+                  Tell us about your project and we&apos;ll get back to you within 24 hours with a transparent quote. No pressure. No obligation. Just an honest assessment from the owner who oversees every install.
                 </p>
                 <div className="mt-8">
                   <IrresistibleOffer variant="card" />

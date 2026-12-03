@@ -3,7 +3,7 @@
   "fetchedAt": "2026-04-17T00:00:00Z",
   "placeId": "ChIJ5Y3hV6sYQkkRdsjLN37SP6c",
   "rating": 5,
-  "total": 94,
+  "total": 118,
   "reviews": [
     {
       "name": "Leon Tackitt",
@@ -325,5 +325,7 @@
       "relativeTime": null,
       "text": "Great job, great team! Thorough, careful, protected our plants, and worked with our schedule. Matt was very informative through the entire project and we appreciate the personal touch — love the new house numbers!"
     }
-  ]
+  ],
+  "totalCheckedAt": "2026-12-02",
+  "totalSource": "Google Maps place page, live count (5.0 stars, 118 reviews)"
 }

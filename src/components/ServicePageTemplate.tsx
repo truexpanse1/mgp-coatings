@@ -199,13 +199,10 @@ export default function ServicePageTemplate({
               <span className="text-cream/70 text-sm">5.0 Rated</span>
             </div>
             <div className="text-cream/30 hidden md:block">|</div>
-            <span className="text-cream/70 text-sm">30+ Years Experience</span>
-            <div className="text-cream/30 hidden md:block">|</div>
-            <span className="text-cream/70 text-sm">500+ Projects Completed</span>
-            <div className="text-cream/30 hidden md:block">|</div>
+            
             <span className="text-cream/70 text-sm">CA License #1061424</span>
             <div className="text-cream/30 hidden md:block">|</div>
-            <span className="text-cream/70 text-sm">Family Owned Since 2019</span>
+            <span className="text-cream/70 text-sm">Family Owned, Licensed Since 2019</span>
           </div>
         </div>
       </section>
@@ -310,10 +307,10 @@ export default function ServicePageTemplate({
               <div className="md:col-span-2">
                 <SectionLabel label="Your Craftsman" />
                 <h3 className="font-playfair text-2xl md:text-3xl text-cream mt-3 leading-tight">
-                  Matt Gifford — 30+ Years on the Central Coast
+                  Matt Gifford — Owner, On Every Job
                 </h3>
                 <p className="text-cream/80 mt-4 leading-relaxed">
-                  Matt started in construction at 16 and has been perfecting his craft ever since. He founded MGP Coatings in 2019 to bring premium, no-shortcut coating systems to homeowners and businesses across San Luis Obispo County. Every project is run by Matt personally — no subcontractors, no learning curve, no excuses.
+                  Matt&apos;s company was first licensed in California in 2019; in 2024 he expanded into surface coatings as MGP Coatings to bring premium, no-shortcut coating systems to homeowners and businesses across San Luis Obispo County. Every project is run by Matt personally — no subcontractors, no learning curve, no excuses.
                 </p>
                 <div className="mt-5 flex flex-wrap items-center gap-4 text-xs text-cream/60 font-montserrat uppercase tracking-wider">
                   <span>CA License #1061424</span>
@@ -471,7 +468,7 @@ export default function ServicePageTemplate({
                   Request Your Free Estimate
                 </h2>
                 <p className="text-muted mt-4 leading-relaxed text-lg">
-                  Fill out the form and we&apos;ll get back to you within 24 hours with a free on-site estimate. No pressure. No obligation. Just an honest quote from a craftsman with 30+ years of experience.
+                  Fill out the form and we&apos;ll get back to you within 24 hours with a free on-site estimate. No pressure. No obligation. Just an honest quote from the owner who oversees every install.
                 </p>
 
                 <div className="mt-8">

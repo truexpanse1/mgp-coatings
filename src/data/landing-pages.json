@@ -9,9 +9,9 @@
     "hero": {
       "preHeadline": "SLO County Homeowners",
       "headline": "Your Showroom Garage Floor — Installed in as Little as 1 Day",
-      "subheadline": "We install Simiron's polyurea-based system finished with a UV-stable polyaspartic topcoat — the floor that won't yellow, peel, or lift. Backed by 101 five-star reviews and 30+ years of Matt Gifford overseeing every install. Flexible financing available.",
+      "subheadline": "We install Simiron's polyurea-based system finished with a UV-stable polyaspartic topcoat — the floor that won't yellow, peel, or lift. Rated 5.0 on Google, with Matt Gifford overseeing every install. Flexible financing available.",
       "trustChips": [
-        "101 Five-Star Reviews",
+        "5.0★ Google Rating",
         "1-2 Day Install",
         "Licensed #1061424",
         "Flexible Financing"
@@ -44,7 +44,7 @@
         }
       ],
       "totalValue": "Always Included",
-      "scarcity": "Matt personally oversees every install — only 3 garage slots a week. Flexible financing available."
+      "scarcity": "Matt personally oversees every install. Flexible financing available."
     },
     "problem": {
       "headline": "Why most garage floors look like hell 3 years in",
@@ -59,7 +59,7 @@
       "headline": "The MGP coating system. Built around what your concrete actually needs.",
       "points": [
         "Full diamond-grind prep with moisture testing — we profile the concrete and check for moisture before a drop of coating goes down, because bad prep is the #1 reason floors fail.",
-        "A tough polyurea basecoat — Simiron's industrial-grade SIMFLAKE SB system — bonded to your prepped slab and sealed with a UV-stable polyaspartic topcoat that won't yellow, peel, or lift.",
+        "A tough polyurea basecoat — Simiron's industrial-grade SIMFLAKE SB system — applied to your prepped slab and sealed with a UV-stable polyaspartic topcoat that won't yellow, peel, or lift.",
         "We stand behind our work. If a genuine workmanship issue appears under normal residential use, we come back and make it right.",
         "Most installs done in 1-2 days. Walk on it the next day; allow 5 days before driving or parking while the system fully cures.",
         "Chip colors, gloss levels, and custom finishes — your garage, your taste."
@@ -130,8 +130,8 @@
       "headline": "Safer. Cooler. Resort-Quality Pool Decks.",
       "subheadline": "Slip-resistant, temperature-reducing coatings that make your deck safer for kids and gentler on bare feet. Installed in 1-2 days before pool season hits.",
       "trustChips": [
-        "94 Five-Star Reviews",
-        "Premium Warranty",
+        "5.0★ Google Rating",
+        "We Stand Behind Our Work",
         "Chlorine + UV Stable",
         "Slip-Resistant Texture"
       ],
@@ -158,43 +158,43 @@
           "value": "✓"
         },
         {
-          "name": "Premium Workmanship Warranty",
+          "name": "Our Workmanship Assurance — We Stand Behind Our Work",
           "value": "✓"
         }
       ],
       "totalValue": "Always Free",
-      "scarcity": "Matt personally oversees every pool deck install. Only 2 pool deck slots per week during peak season."
+      "scarcity": "Matt personally oversees every pool deck install."
     },
     "problem": {
       "headline": "Why most pool decks become painful — literally",
       "points": [
-        "Untreated concrete bakes in the Central Coast sun and can scorch bare feet at 140°F+ on a 90° day.",
+        "Untreated concrete bakes in the Central Coast sun and gets uncomfortably hot under bare feet.",
         "Smooth concrete + pool water = fall hazard, especially for kids running between the pool and the patio.",
-        "Pool chemicals (chlorine, muriatic acid) slowly eat untreated concrete. The cracks you're ignoring now turn into expensive repairs in 2-3 years.",
+        "Pool chemicals and weather wear on untreated concrete, and small cracks tend to grow into bigger repairs.",
         "Cheap pool-deck paint peels in a single summer. DIY kits aren't built for constant water, sun, and chemical exposure."
       ]
     },
     "solution": {
-      "headline": "Our pool deck system. Cool, grippy, chlorine-proof.",
+      "headline": "Our pool deck system. Cooler underfoot, grippy, chlorine-resistant.",
       "points": [
         "Cool-touch textured coating. Reflects heat and adds grip — meaningfully safer for bare feet and kids.",
-        "Chlorine + UV stable. Formulated for decades of pool chemistry and direct California sun.",
+        "Chemical- and UV-resistant. The polyaspartic topcoat is UV stable and chemical resistant, made for pool chemistry and direct California sun.",
         "Crack repair included. We fix what's broken before we coat — no hiding problems under a pretty finish.",
         "Custom texture + color. Match your home, your landscaping, or go resort-style bold.",
-        "Premium workmanship warranty on material and installation. If it fails within the warranty period, we fix it."
+        "We stand behind our work. If a genuine workmanship issue appears, we inspect it and make it right."
       ]
     },
     "guarantees": [
       {
-        "title": "Premium Workmanship Warranty",
-        "body": "If our coating peels or delaminates within the warranty period, we come back and make it right. Full warranty terms are written into your project contract."
+        "title": "We Stand Behind Our Work",
+        "body": "If a genuine workmanship issue appears under normal residential use, contact us — we'll inspect the pool deck and make it right. We review exactly what that means with you before we begin."
       },
       {
         "title": "Owner-Overseen, Every Job",
         "body": "Matt Gifford personally oversees every install — vetting your concrete, selecting the right system, and standing behind the finished work."
       },
       {
-        "title": "Simiron-Authorized Distributor",
+        "title": "Simiron Professional Systems",
         "body": "We install Simiron's professional-grade coatings — chlorine- and UV-stable systems built for pool environments."
       }
     ],
@@ -202,10 +202,10 @@
       "title": "5 Questions Smart Homeowners Ask Before Hiring a Concrete Coating Installer",
       "subtitle": "The questions a real pro will welcome — and a part-timer will dodge. Use these on every pool deck quote.",
       "bullets": [
-        "The chemistry question (epoxy or polyurea?) that separates 5-year coatings from 15-year coatings",
+        "The chemistry question (epoxy vs. polyurea base) that separates a floor that lasts from one that peels in a few years",
         "How long the install actually takes — and the timeline that signals 'no real prep'",
         "The CSLB license question, plus how to verify it yourself in 60 seconds",
-        "What a real installer-backed warranty covers — and what 'manufacturer warranty' really means",
+        "What a real installer-backed assurance covers — and what 'manufacturer warranty' really means",
         "How many local Google reviews are enough — and how to spot the fakes"
       ],
       "filename": "mgp-5-questions-installer.html"
@@ -213,7 +213,7 @@
     "faqs": [
       {
         "q": "How much does pool deck coating cost?",
-        "a": "Most SLO County pool decks run $4,000-$8,500 depending on square footage, condition of the existing concrete, and texture choices. Every quote is free and on-site."
+        "a": "It depends on square footage, the condition of the existing concrete, and texture choices, so every quote is free and done on-site. You get an exact number, not a guess."
       },
       {
         "q": "How much cooler will it actually be?",
@@ -225,7 +225,7 @@
       },
       {
         "q": "Will pool chemistry hurt the coating?",
-        "a": "Not ours. We use chlorine-stable, UV-stable systems formulated specifically for pool environments. That's why our workmanship warranty stands behind it."
+        "a": "Not ours. We use chlorine-stable, UV-stable systems formulated for pool environments, and we stand behind our workmanship."
       },
       {
         "q": "How long until we can use the pool again?",
@@ -246,11 +246,11 @@
     "heroImage": "/images/heroes/driveway.jpg",
     "hero": {
       "preHeadline": "SLO County Homeowners",
-      "headline": "The #1 Curb Appeal Upgrade, Done in 1-2 Days",
-      "subheadline": "Hot-tire resistant, oil-proof polyurea + polyaspartic driveway coatings that add thousands to your home's curb appeal. Premium workmanship warranty. 94 five-star reviews. Overseen by Matt Gifford on every install.",
+      "headline": "A Driveway Coating Built for Hot Tires — Done in 1-2 Days",
+      "subheadline": "Polyurea base with a polyaspartic topcoat: hot-tire resistant, chemical resistant, and UV stable. We stand behind our work, and Matt Gifford oversees every install.",
       "trustChips": [
-        "94 Five-Star Reviews",
-        "Premium Warranty",
+        "5.0★ Google Rating",
+        "We Stand Behind Our Work",
         "Hot Tire Resistant",
         "Licensed #1061424"
       ],
@@ -277,27 +277,27 @@
           "value": "✓"
         },
         {
-          "name": "Premium Workmanship Warranty",
+          "name": "Our Workmanship Assurance — We Stand Behind Our Work",
           "value": "✓"
         }
       ],
       "totalValue": "Always Free",
-      "scarcity": "Matt personally oversees every driveway install. Only 2 driveway slots per week."
+      "scarcity": "Matt personally oversees every driveway install."
     },
     "problem": {
       "headline": "Your driveway is the first thing buyers and guests see",
       "points": [
         "Oil stains, tire marks, and concrete dust send a signal: this house is tired.",
         "Untreated concrete cracks faster under Central Coast heat cycles and winter rain — once cracks spread, repair cost climbs fast.",
-        "Hot tires peel most DIY coatings within a year. Cheap driveway paint = money in the trash.",
+        "Hot tires peel many DIY driveway paints. Cheap driveway paint = money in the trash.",
         "The longer you wait, the more the concrete degrades underneath — and prep cost goes up."
       ]
     },
     "solution": {
       "headline": "Our driveway system. Built for hot tires, oil, and UV.",
       "points": [
-        "Hot tire resistant polyaspartic topcoat — the only coating system proven to survive hot tire lift.",
-        "Oil-proof + chemical-resistant. Spills wipe clean like tile.",
+        "Polyaspartic topcoat over a polyurea base — the system we use on driveways because it resists hot-tire lift that peels cheap driveway paint.",
+        "Chemical-resistant. Oil and spills wipe up instead of soaking into bare concrete.",
         "UV stable. Won't yellow, chalk, or fade in Central Coast sun like cheap acrylic sealers do.",
         "Diamond-grind prep + crack repair included. We fix what's broken, then coat.",
         "Custom color, gloss, and chip options to complement your home's exterior."
@@ -305,15 +305,15 @@
     },
     "guarantees": [
       {
-        "title": "Premium Workmanship Warranty",
-        "body": "If our coating peels or delaminates within the warranty period, we come back and make it right. Full warranty terms are written into your project contract."
+        "title": "We Stand Behind Our Work",
+        "body": "If a genuine workmanship issue appears under normal residential use, contact us — we'll inspect the driveway and make it right. We review exactly what that means with you before we begin."
       },
       {
         "title": "Owner-Overseen, Every Job",
         "body": "Matt Gifford personally oversees every install — vetting your concrete, selecting the right system, and standing behind the finished work."
       },
       {
-        "title": "Simiron-Authorized Distributor",
+        "title": "Simiron Professional Systems",
         "body": "We install Simiron's professional-grade polyurea and polyaspartic driveway systems — built for hot tires, oil, and Central Coast UV."
       }
     ],
@@ -321,10 +321,10 @@
       "title": "5 Questions Smart Homeowners Ask Before Hiring a Concrete Coating Installer",
       "subtitle": "The questions a real pro will welcome — and a part-timer will dodge. Use these on every driveway quote.",
       "bullets": [
-        "The chemistry question (epoxy or polyurea?) that separates 5-year coatings from 15-year coatings",
+        "The chemistry question (epoxy vs. polyurea base) that separates a floor that lasts from one that peels in a few years",
         "How long the install actually takes — and the timeline that signals 'no real prep'",
         "The CSLB license question, plus how to verify it yourself in 60 seconds",
-        "What a real installer-backed warranty covers — and what 'manufacturer warranty' really means",
+        "What a real installer-backed assurance covers — and what 'manufacturer warranty' really means",
         "How many local Google reviews are enough — and how to spot the fakes"
       ],
       "filename": "mgp-5-questions-installer.html"
@@ -332,11 +332,11 @@
     "faqs": [
       {
         "q": "How much does a driveway coating cost?",
-        "a": "Most SLO County driveways run $3,800-$9,500 depending on square footage and concrete condition. Every quote is free and done on-site so you get an exact number, not an estimate."
+        "a": "It depends on square footage and concrete condition. Every quote is free and done on-site so you get an exact number, not an estimate."
       },
       {
         "q": "Will it really survive hot tires?",
-        "a": "Yes — when you use the right system for a driveway. Our polyurea base with a polyaspartic topcoat is specifically rated for hot tire contact, which is why our workmanship warranty stands behind it on driveway installs."
+        "a": "Yes, when you use the right system for a driveway. We install a polyurea base with a polyaspartic topcoat, and we stand behind our workmanship on driveway installs."
       },
       {
         "q": "What about oil stains?",
@@ -344,7 +344,7 @@
       },
       {
         "q": "Can you coat a cracked driveway?",
-        "a": "Yes. We repair cracks with structural epoxy before coating. If the concrete is severely damaged, we'll tell you honestly whether coating is the right call or whether you need replacement first."
+        "a": "Usually, yes. We fill cracks with a polyurea crack filler before coating. If the concrete is severely damaged, we'll tell you honestly whether coating is the right call or whether you need replacement first."
       },
       {
         "q": "How long is the install?",
@@ -352,7 +352,7 @@
       },
       {
         "q": "Does it add to resale value?",
-        "a": "Curb appeal is one of the highest-ROI upgrades for a home. A professionally coated driveway is often the first detail buyers mention positively."
+        "a": "A clean, coated driveway is one of the first things people see when they pull up to a home. We can't promise a resale number, but it's an upgrade buyers and neighbors notice."
       }
     ]
   }

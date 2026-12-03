@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     url: "https://mgpcoatings.solutions/",
     title: "MGP Coatings | Premium Concrete Coatings in SLO County",
     description:
-      "Garage floors, pool decks, patios, driveways, epoxy flooring and countertops. 30+ years of experience. Free on-site estimate. Call (805) 952-5301.",
+      "Polyaspartic garage floors, pool decks, patios, driveways and commercial floors. CA License #1061424. Free on-site estimate. Call (805) 952-5301.",
     siteName: "MGP Coatings",
     images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "MGP Coatings — Premium Concrete Coatings in SLO County" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "MGP Coatings | Premium Concrete Coatings in SLO County",
-    description: "Garage floors, pool decks, patios, driveways, epoxy flooring. 30+ years experience.",
+    description: "Polyaspartic garage floors, pool decks, patios, driveways and commercial floors in SLO County.",
     images: ["/images/og-image.jpg"],
   },
   alternates: {

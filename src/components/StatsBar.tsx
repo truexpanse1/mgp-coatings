@@ -3,10 +3,10 @@
 import FadeIn from "./FadeIn";
 
 const stats = [
-  { number: "30+", label: "Years Experience" },
-  { number: "500+", label: "Projects Completed" },
-  { number: "5\u2605", label: "Rated on Google & Yelp" },
-  { number: "10+", label: "Regions Served" },
+  { number: "5.0\u2605", label: "Google Rating" },
+  { number: "2019", label: "CA Licensed Since" },
+  { number: "1-2", label: "Day Installs" },
+  { number: "11", label: "Cities Served" },
 ];
 
 export default function StatsBar() {

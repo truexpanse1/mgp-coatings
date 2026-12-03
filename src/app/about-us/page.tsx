@@ -6,9 +6,9 @@ import SectionLabel from "@/components/SectionLabel";
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
-  title: "About Matt Gifford | 30+ Years of Coatings Expertise in SLO County",
+  title: "About Matt Gifford | Owner of MGP Coatings, SLO County",
   description:
-    "Meet Matt Gifford — 30+ years of professional concrete coatings and epoxy flooring experience across San Luis Obispo County. Licensed, insured, and trusted. CA License #1061424.",
+    "Meet Matt Gifford, owner of MGP Coatings: polyaspartic and polyurea concrete coatings across San Luis Obispo County. Licensed since 2019 and insured. CA License #1061424.",
   keywords: [
     "matt gifford",
     "mgp coatings owner",
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://mgpcoatings.solutions/about-us/",
     title: "About Matt Gifford | MGP Coatings",
-    description: "30+ years of professional concrete coatings and epoxy flooring across SLO County.",
+    description: "Owner-run polyaspartic and polyurea concrete coatings across SLO County. CA License #1061424.",
     siteName: "MGP Coatings",
     images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "Matt Gifford — Owner, MGP Coatings" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "About Matt Gifford | MGP Coatings",
-    description: "30+ years of professional concrete coatings across SLO County.",
+    description: "Owner-run concrete coatings across SLO County. CA License #1061424.",
     images: ["/images/og-image.jpg"],
   },
   alternates: { canonical: "https://mgpcoatings.solutions/about-us/" },
@@ -46,7 +46,7 @@ export default function AboutPage() {
               Meet Matt Gifford
             </h1>
             <p className="text-muted text-lg mt-4 max-w-2xl">
-              Over three decades of transforming surfaces across the Central Coast.
+              Owner-run concrete coatings across San Luis Obispo County. Licensed in California since 2019.
             </p>
           </FadeIn>
         </div>
@@ -73,16 +73,16 @@ export default function AboutPage() {
               <div>
                 <div className="gold-line mb-6" />
                 <h2 className="font-playfair text-3xl text-cream">
-                  A Lifetime of Craftsmanship
+                  Owner-Run, Start to Finish
                 </h2>
                 <div className="mt-6 space-y-4 text-muted leading-relaxed">
                   <p>
-                    Matt Gifford was born and raised in Tulare County. In 2019 he
-                    launched MGP Coatings, building a reputation for quality
-                    craftsmanship over more than 30 years in the trade. Two and a half
-                    years ago he moved to the Central Coast, and in 2024 expanded into
-                    surface coatings — becoming MGP Coatings, one of San Luis Obispo
-                    County&apos;s most trusted names in concrete coatings and epoxy flooring.
+                    Matt Gifford was born and raised in Tulare County. His company was
+                    first licensed by the California Contractors State License Board in
+                    2019 (CA License #1061424). After moving to the Central Coast he
+                    expanded into surface coatings in 2024, and today MGP Coatings
+                    installs polyurea and polyaspartic floor systems for homes and
+                    businesses across San Luis Obispo County.
                   </p>
                   <p>
                     Every project Matt takes on reflects his commitment to quality. From

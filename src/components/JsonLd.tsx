@@ -42,9 +42,9 @@ export function LocalBusinessJsonLd() {
     "@id": `${SITE_URL}/#business`,
     name: "MGP Coatings",
     alternateName: "MGP Coatings",
-    legalName: "Matt Gifford Painting LLC",
+    legalName: "Gifford Matt Painting LLC",
     description:
-      "Premium concrete coatings, epoxy flooring, and epoxy countertop services across San Luis Obispo County. 30+ years of experience. Most projects completed in 1-2 days. Family owned since 2019.",
+      "Polyaspartic and polyurea concrete coatings for garage floors, pool decks, patios, driveways and commercial floors across San Luis Obispo County. Polyurea base with a polyaspartic topcoat. Most projects completed in 1-2 days. Family owned; CSLB license issued 2019.",
     slogan: "Transforming Surfaces.",
     url: SITE_URL,
     telephone: "+1-805-952-5301",
@@ -57,7 +57,7 @@ export function LocalBusinessJsonLd() {
       "@type": "Person",
       name: "Matt Gifford",
       jobTitle: "Owner",
-      description: "30+ years of construction and coatings experience since age 16.",
+      description: "Owner of MGP Coatings; qualifying individual on CA License #1061424.",
     },
     address: {
       "@type": "PostalAddress",
@@ -212,7 +212,7 @@ export function OrganizationJsonLd() {
     "@type": "Organization",
     "@id": `${SITE_URL}/#organization`,
     name: "MGP Coatings",
-    legalName: "Matt Gifford Painting LLC",
+    legalName: "Gifford Matt Painting LLC",
     url: SITE_URL,
     logo: {
       "@type": "ImageObject",

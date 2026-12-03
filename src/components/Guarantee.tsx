@@ -41,7 +41,7 @@ export default function Guarantee({ title, body }: GuaranteeProps) {
                 <span className="text-gold/40">•</span>
                 <span>Insured</span>
                 <span className="text-gold/40">•</span>
-                <span>30+ Years</span>
+                <span>Licensed Since 2019</span>
                 <span className="text-gold/40">•</span>
                 <span>Family Owned</span>
               </div>

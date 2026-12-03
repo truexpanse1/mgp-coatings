@@ -98,7 +98,7 @@ export default function Reviews() {
               {[
                 { icon: Award, label: "BBB A+ Rated", sub: "Accredited since 2024" },
                 { icon: Shield, label: "Licensed & Insured", sub: "CA License #1061424" },
-                { icon: Clock, label: "30+ Years Experience", sub: "Central Coast craftsmanship" },
+                { icon: Clock, label: "Licensed Since 2019", sub: "CSLB-verified, owner-run" },
               ].map((item, i) => (
                 <FadeIn key={item.label} delay={i * 0.15}>
                   <div className="bg-surface rounded-xl p-8 border border-white/5 h-full flex flex-col items-center text-center">

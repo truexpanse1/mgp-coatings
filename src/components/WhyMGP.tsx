@@ -8,7 +8,7 @@ import SectionLabel from "./SectionLabel";
 const points = [
   "No chipping or peeling",
   "Most projects completed in 1-2 days",
-  "30+ years professional experience",
+  "Owner-run, licensed CA #1061424",
   "Endless color and finish options",
 ];
 
@@ -42,7 +42,7 @@ export default function WhyMGP() {
                 Fast, Expert Installation.
               </h2>
               <p className="text-muted mt-6 leading-relaxed">
-                With over three decades of hands-on experience, Matt Gifford delivers
+                Owner Matt Gifford personally oversees every install and delivers
                 coatings that don&apos;t just look incredible — they perform for years.
                 Every project is completed with precision, using professional-grade
                 materials that resist wear, stains, and the California elements.

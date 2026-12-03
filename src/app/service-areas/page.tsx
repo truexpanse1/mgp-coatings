@@ -61,8 +61,8 @@ export default function ServiceAreasPage() {
               Serving All of SLO County
             </h1>
             <p className="text-muted text-lg mt-4 max-w-2xl">
-              From Paso Robles to Pismo Beach, we bring 30+ years of coating expertise
-              to every corner of San Luis Obispo County.
+              From Paso Robles to Pismo Beach, we install polyaspartic and polyurea coatings
+              in every corner of San Luis Obispo County.
             </p>
           </FadeIn>
         </div>
