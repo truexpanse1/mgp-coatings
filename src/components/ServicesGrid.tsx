@@ -17,9 +17,14 @@ export default function ServicesGrid() {
           </h2>
         </FadeIn>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-14">
+        {/* Flex-wrap so an odd card count (7 since the commercial page) centers the last row */}
+        <div className="flex flex-wrap justify-center gap-6 mt-14">
           {services.map((service, i) => (
-            <FadeIn key={service.slug} delay={i * 0.1}>
+            <FadeIn
+              key={service.slug}
+              delay={i * 0.1}
+              className="w-full md:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]"
+            >
               <Link href={`/${service.slug}`} className="group block relative overflow-hidden rounded-xl aspect-[4/3]">
                 {/* Image / Placeholder */}
                 <div className="absolute inset-0 bg-surface">

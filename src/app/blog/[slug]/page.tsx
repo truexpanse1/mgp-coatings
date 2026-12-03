@@ -116,7 +116,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               </span>
               <span className="flex items-center gap-1.5">
                 <Calendar size={12} />
-                {new Date(post.datePublished).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+                {new Date(post.datePublished).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
               </span>
               <span className="flex items-center gap-1.5">
                 <Clock size={12} />
