@@ -17,6 +17,7 @@ const navLinks = [
 
 const serviceLinks = [
   { name: "Garage Floor Coatings", href: "/garage-floor-coatings/" },
+  { name: "Commercial Floor Coatings", href: "/commercial-floor-coatings/" },
   { name: "Pool Deck Coatings", href: "/pool-deck-coatings/" },
   { name: "Patio Coatings", href: "/patio-coatings/" },
   { name: "Driveway Coatings", href: "/driveway-coatings/" },

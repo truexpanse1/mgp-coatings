@@ -59,6 +59,7 @@ export default function Footer() {
             <ul className="space-y-3">
               {[
                 { name: "Garage Floor Coatings", href: "/garage-floor-coatings/" },
+                { name: "Commercial Floor Coatings", href: "/commercial-floor-coatings/" },
                 { name: "Pool Deck Coatings", href: "/pool-deck-coatings/" },
                 { name: "Patio Coatings", href: "/patio-coatings/" },
                 { name: "Driveway Coatings", href: "/driveway-coatings/" },

@@ -127,6 +127,111 @@
     "beforeAfter": []
   },
   {
+    "slug": "commercial-floor-coatings",
+    "title": "Commercial Floor Coatings",
+    "image": "/images/heroes/commercial-hangar-1920.jpg",
+    "description": "Commercial floor coatings in San Luis Obispo County: polyurea and polyaspartic systems for shops, warehouses, showrooms and back-of-house floors. Chemical resistant, UV stable. Licensed CA #1061424.",
+    "audienceCallout": "For SLO County Business Owners and Property Managers",
+    "hero": "Commercial Floor Coatings in San Luis Obispo County",
+    "heroSubtitle": "Polyurea and polyaspartic floor systems for shops, warehouses, showrooms and back-of-house floors. Scoped in person by the owner.",
+    "intro": "A commercial floor has to take foot traffic, carts, spills and cleaning chemicals every day, and it has to look professional while it does. We start with diamond grinding to open the concrete to a proper profile, test for moisture and add a moisture vapor barrier primer when the slab needs it, and fill cracks with polyurea filler. Then we install an industrial-grade system: a polyurea basecoat and a chemical-resistant, UV-stable polyaspartic topcoat, with decorative chip, solid color or an anti-slip texture to suit the space. The coatings are made in the USA by Simiron, which has manufactured them since 1992.",
+    "problemHeadline": "Bare Concrete Works Against Your Business",
+    "problem": "Bare concrete sheds dust onto stock and equipment, soaks up oil and spills, and never looks clean no matter how often it's mopped. Customers and inspectors notice.",
+    "painPoints": [
+      {
+        "title": "Concrete Dust",
+        "desc": "Untreated slabs shed dust onto shelving, products and equipment."
+      },
+      {
+        "title": "Stains That Stay",
+        "desc": "Oil, chemicals and food spills soak into bare concrete."
+      },
+      {
+        "title": "Hard to Clean",
+        "desc": "Porous concrete holds dirt that a mop can't reach."
+      },
+      {
+        "title": "Downtime",
+        "desc": "Slow-curing coatings can keep a space closed for days."
+      }
+    ],
+    "features": [
+      "Polyurea basecoat + polyaspartic topcoat",
+      "Diamond-grind prep to a proper concrete profile",
+      "Moisture testing, with a vapor barrier primer when needed",
+      "Crack repair with polyurea filler before coating",
+      "Chemical resistant, abrasion resistant, UV stable",
+      "Anti-slip texture available",
+      "Gloss, satin or non-skid finishes",
+      "33 standard chip blends, or solid and custom colors",
+      "Foot traffic the next day"
+    ],
+    "benefits": [
+      {
+        "title": "Quick Return to Service",
+        "desc": "Walk on it the next day. Allow 5 days before vehicle traffic."
+      },
+      {
+        "title": "Chemical Resistant",
+        "desc": "The polyaspartic topcoat resists chemicals, abrasion and scratches."
+      },
+      {
+        "title": "Easy to Maintain",
+        "desc": "A seamless surface that sweeps and mops clean and hides dirt."
+      },
+      {
+        "title": "Safer Footing",
+        "desc": "Add an anti-slip texture where floors get wet."
+      }
+    ],
+    "valueStack": [],
+    "valueTotal": "",
+    "bonuses": [],
+    "guarantee": {
+      "title": "The MGP Workmanship Promise",
+      "body": "We stand behind every floor we install. If there's a genuine workmanship issue, we make it right. Matt owns the company and personally scopes every commercial job."
+    },
+    "warning": {
+      "title": "What It Costs to Wait",
+      "body": "Every month on bare concrete means more dust, more stains soaking in, and more cracks to repair before a coating can go down."
+    },
+    "scarcity": "Matt scopes every commercial floor in person. Call early to get on the calendar.",
+    "pricingNote": "",
+    "faqs": [
+      {
+        "q": "What is the best floor coating for a commercial space?",
+        "a": "It depends on traffic, chemicals and moisture in the slab. For most shops, showrooms, warehouses and back-of-house floors we recommend a polyurea basecoat with a polyaspartic topcoat: it is chemical resistant, abrasion resistant and UV stable, and it returns to foot traffic the next day. We confirm the system at an on-site walk-through."
+      },
+      {
+        "q": "Can you coat our floor without shutting down the business?",
+        "a": "Yes. We can work in sections to minimize disruption and complete the project on your schedule."
+      },
+      {
+        "q": "How soon can employees walk on a new floor?",
+        "a": "Foot traffic the next day. For vehicles, allow 5 days."
+      },
+      {
+        "q": "Is polyaspartic or epoxy better for a commercial floor?",
+        "a": "Epoxy is a long-established, high-build coating, but most epoxies yellow in sunlight and cure slowly. Polyaspartic topcoats are UV stable and cure fast, which shortens downtime. Our polyaspartic vs. epoxy guide compares them side by side."
+      },
+      {
+        "q": "Is a coated commercial floor slip resistant?",
+        "a": "Any coated floor can be slippery when wet. An anti-slip texture or non-skid finish adds grip, and we recommend it for wet areas."
+      },
+      {
+        "q": "What if our slab has moisture problems?",
+        "a": "We test for moisture before coating. When a slab transmits moisture, we use a moisture vapor barrier primer before the coating system."
+      },
+      {
+        "q": "Are you licensed and insured?",
+        "a": "Yes. MGP Coatings holds California contractor license #1061424, active since 2019, with liability insurance and workers' compensation on file with the Contractors State License Board. You can verify it at cslb.ca.gov."
+      }
+    ],
+    "gallery": [
+      "/images/gallery-7.jpg"
+    ]
+  },
+  {
     "slug": "pool-deck-coatings",
     "title": "Pool Deck Coatings",
     "image": "/images/heroes/pool-deck.jpg",

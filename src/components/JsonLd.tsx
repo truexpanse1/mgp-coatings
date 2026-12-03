@@ -88,6 +88,7 @@ export function LocalBusinessJsonLd() {
       "Epoxy Flooring",
       "Polyaspartic Coatings",
       "Garage Floor Coatings",
+      "Commercial Floor Coatings",
       "Pool Deck Coatings",
       "Patio Coatings",
       "Driveway Coatings",
@@ -125,6 +126,10 @@ export function LocalBusinessJsonLd() {
         {
           "@type": "Offer",
           itemOffered: { "@type": "Service", name: "Garage Floor Coatings", url: `${SITE_URL}/garage-floor-coatings/` },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: "Commercial Floor Coatings", url: `${SITE_URL}/commercial-floor-coatings/` },
         },
         {
           "@type": "Offer",
