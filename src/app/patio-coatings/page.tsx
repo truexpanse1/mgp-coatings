@@ -7,20 +7,20 @@ const service = services.find((s) => s.slug === "patio-coatings")!;
 const PAGE_URL = "https://mgpcoatings.solutions/patio-coatings/";
 
 export const metadata: Metadata = {
-  title: "Patio Coatings SLO County | Designer Decorative Concrete | MGP Coatings",
+  title: "Patio Coatings, SLO County | Decorative Concrete",
   description: service.description,
   keywords: ["patio coatings", "decorative concrete", "patio resurfacing", "outdoor living", "san luis obispo", "paso robles", "atascadero", "templeton"],
   openGraph: {
     type: "website",
     url: PAGE_URL,
-    title: "Patio Coatings SLO County | MGP Coatings",
+    title: "Patio Coatings, SLO County | Decorative Concrete | MGP Coatings",
     description: service.description,
     siteName: "MGP Coatings",
     images: [{ url: service.image, width: 1200, height: 630, alt: "Patio coatings by MGP Coatings" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Patio Coatings SLO County | MGP Coatings",
+    title: "Patio Coatings, SLO County | Decorative Concrete | MGP Coatings",
     description: service.description,
     images: [service.image],
   },

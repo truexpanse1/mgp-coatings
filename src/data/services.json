@@ -3,17 +3,17 @@
     "slug": "garage-floor-coatings",
     "title": "Garage Floor Coatings",
     "image": "/images/gallery/garage-001-ocean-1.jpg",
-    "description": "Transform your garage with durable, beautiful epoxy and polyurea systems with a polyaspartic top coat that resist stains, chemicals, and daily wear. Most projects completed in 1-2 days across San Luis Obispo County.",
+    "description": "Polyaspartic garage floor coatings over a polyurea base: UV stable, chemical resistant, and installed in one day. Owner-run, serving San Luis Obispo County. Free on-site estimate.",
     "audienceCallout": "For SLO County Homeowners Tired of Looking at a Stained, Cracked Garage Floor",
-    "hero": "Garage Floor Coatings That Last 15+ Years",
-    "heroSubtitle": "Professional epoxy and polyurea systems with a polyaspartic top coat. Showroom-quality finish that lasts.",
-    "intro": "Your garage is more than storage. It is the first impression of your home, the place you spend Saturday mornings, and the room visitors see before they ever step inside. Our professional-grade system starts with diamond grinding your concrete, then an epoxy or polyurethane basecoat for maximum adhesion, decorative flake for style, and a polyaspartic topcoat for UV stability, chemical resistance, and fast cure. The result: a showroom-quality floor that resists hot tires, oil stains, and daily wear for decades.",
+    "hero": "Polyaspartic Garage Floor Coatings, Installed in One Day",
+    "heroSubtitle": "Simiron's polyurea basecoat, decorative chip and polyaspartic topcoat. Walk on it the next day. Drive on it after 5 days.",
+    "intro": "Your garage is more than storage. It is the first impression of your home, the place you spend Saturday mornings, and the room visitors see before they ever step inside. Our system starts with diamond grinding your concrete, then a polyurea basecoat, a full broadcast of decorative chip, and a UV-stable polyaspartic topcoat. It is Simiron's SIMFLAKE SB 1-Day Polyurea system, made in the USA, and it goes in the same day. The result is a showroom-quality floor that resists hot tires, oil, chemicals and daily wear.",
     "problemHeadline": "Your Garage Floor Is Embarrassing You — And You Know It",
-    "problem": "Cracked, stained, and ugly garage floors don't just look bad — they decrease your property value and make your entire home feel neglected. DIY kits peel within months. You deserve a permanent solution.",
+    "problem": "Cracked, stained, and ugly garage floors don't just look bad. They make the whole home feel neglected, and DIY kits commonly peel. You deserve a floor that's done right the first time.",
     "painPoints": [
       {
         "title": "Hot Tire Pickup",
-        "desc": "DIY kits peel where your tires sit. We use polyaspartic systems that resist hot tire pickup permanently."
+        "desc": "DIY kits often peel where your tires sit. Our polyaspartic topcoat over a polyurea base is built to resist hot-tire pickup."
       },
       {
         "title": "Oil & Chemical Stains",
@@ -29,51 +29,51 @@
       }
     ],
     "features": [
-      "Epoxy or polyurethane basecoat + polyaspartic topcoat system",
-      "Most projects completed in 1-2 days",
-      "Endless color, flake, and metallic finish options",
-      "Diamond-grinding prep included (most contractors skip this)",
+      "Polyurea basecoat + decorative chip + polyaspartic topcoat (Simiron SIMFLAKE SB)",
+      "Same-day install on most garages",
+      "33 standard chip blends, plus custom color matching",
+      "Diamond-grinding prep included",
       "Chemical and stain resistant",
-      "15+ year expected lifespan with proper care",
-      "Hot tire pickup resistant — no peeling or discoloration",
+      "Average thickness over 50 mils (manufacturer spec)",
+      "UV-stable topcoat that won't yellow",
       "Seamless surface — no grout lines to trap dirt",
-      "Industrial-grade materials, not big-box DIY kits"
+      "Industrial-grade coatings, not big-box DIY kits"
     ],
     "benefits": [
       {
-        "title": "Proper Cure Time",
-        "desc": "Light foot traffic in 24 hours, heavy traffic in 48 hours. Full epoxy cure in 5 days for a rock-solid finish."
+        "title": "Fast Return to Use",
+        "desc": "Walk on it the next day. Drive on it after 5 days."
       },
       {
-        "title": "15+ Year Lifespan",
-        "desc": "Professional-grade materials that outlast DIY kits by a decade."
+        "title": "Built to Last",
+        "desc": "Industrial-grade polyurea and polyaspartic coatings, installed over a diamond-ground slab."
       },
       {
-        "title": "Stain Proof",
-        "desc": "Oil, chemicals, and tire marks wipe right off."
+        "title": "Easy to Clean",
+        "desc": "Chemical resistant. Oil and spills wipe up instead of soaking into bare concrete."
       },
       {
-        "title": "Boost Home Value",
-        "desc": "A coated garage floor adds instant curb appeal and resale value."
+        "title": "Curb Appeal",
+        "desc": "A finished garage floor is one of the first things people notice when the door goes up."
       }
     ],
     "valueStack": [],
     "valueTotal": "",
     "bonuses": [
       {
-        "title": "BONUS #1: Free Color Consultation",
+        "title": "Included: Color Consultation",
         "value": "",
-        "desc": "Sit down with Matt and design your perfect floor — flake colors, finish, layout, the works."
+        "desc": "Sit down with Matt and design your floor: chip blend, finish and texture."
       },
       {
-        "title": "BONUS #2: Care & Maintenance Kit",
+        "title": "Included: Diamond-Grind Prep + Crack Repair",
         "value": "",
-        "desc": "Walk away with the cleaning tools and instructions to keep your floor looking brand new for years."
+        "desc": "We grind the slab to a proper profile and fill cracks with polyurea filler before coating."
       },
       {
-        "title": "BONUS #3: Workmanship Guarantee",
+        "title": "Included: Workmanship Assurance",
         "value": "",
-        "desc": "We stand behind every garage floor we install. If there's an issue, we make it right."
+        "desc": "We stand behind every garage floor we install. If there's a genuine workmanship issue, we make it right."
       }
     ],
     "guarantee": {
@@ -82,26 +82,34 @@
     },
     "warning": {
       "title": "What It Costs to Wait",
-      "body": "Every month you delay, your concrete absorbs more oil, develops more cracks, and becomes harder (and more expensive) to repair. The job that costs $X today can cost 50% more in two years if the substrate degrades. Worse, your home shows worse to buyers and visitors every single day you wait."
+      "body": "Every month you wait, bare concrete keeps absorbing oil, cracks keep growing, and the repair work before coating gets bigger. Your garage also keeps showing that way to everyone who sees it."
     },
-    "scarcity": "We only book 3 garage floor projects per week to maintain quality. Spots for the next 30 days fill quickly — especially in spring and fall.",
+    "scarcity": "Matt personally oversees every install, so the calendar fills up. Call early, especially in spring and fall.",
     "pricingNote": "",
     "faqs": [
       {
         "q": "How long does installation take?",
-        "a": "Most garage floors are completed in 1-2 days. Light foot traffic is safe after 24 hours, heavy foot traffic after 48 hours. The epoxy needs a full 5 days for a complete cure."
+        "a": "Most garage floors are installed in one day. You can walk on it the next day and drive on it after 5 days."
+      },
+      {
+        "q": "What coating system do you use?",
+        "a": "Simiron's SIMFLAKE SB 1-Day Polyurea system: a polyurea basecoat, decorative chip broadcast to refusal, and a polyaspartic topcoat. Simiron has made coatings in the USA since 1992."
+      },
+      {
+        "q": "Is polyaspartic better than epoxy for a garage floor?",
+        "a": "For most garages, yes. A polyaspartic topcoat is UV stable, so it won't yellow the way many epoxies do, and it cures fast enough to install in one day. We put it over a flexible polyurea base rather than epoxy. See our polyaspartic vs. epoxy guide for the full comparison."
       },
       {
         "q": "Will it peel like the DIY kits?",
-        "a": "No. We use professional-grade polyaspartic and epoxy systems with proper diamond grinding prep — completely different from big-box store kits."
+        "a": "DIY kits commonly peel because they go on unground concrete. We diamond-grind every slab to a proper profile and use industrial-grade polyurea and polyaspartic coatings, which is completely different from a big-box kit."
       },
       {
         "q": "Is it slippery when wet?",
-        "a": "Any coated surface can be slippery when wet. We do our best to make every floor as slip-resistant as possible by incorporating textured flake and anti-slip additives into our systems. For areas with frequent water exposure, we recommend additional non-slip treatments."
+        "a": "Any coated surface can be slippery when wet. The chip texture adds grip, and an anti-slip texture is available. For areas with frequent water, ask about a non-skid finish."
       },
       {
         "q": "How do I maintain it?",
-        "a": "Simply sweep and mop as needed. The seamless surface makes cleaning effortless."
+        "a": "Sweep and mop as needed. The seamless surface is easy to clean and hides dirt and small imperfections."
       },
       {
         "q": "Do you offer financing?",
@@ -538,12 +546,12 @@
       "title": "Bare Concrete Costs You Money Every Day",
       "body": "Lost product. Failed inspections. Ugly spaces that drive away customers. Slip injuries. Cleanup labor. The cost of doing nothing is rarely zero — and often higher than the cost of installing the right system."
     },
-    "scarcity": "Commercial epoxy projects book 4-8 weeks out. Residential epoxy fits between commercial jobs.",
+    "scarcity": "Matt scopes every commercial floor in person. Call early to get on the calendar.",
     "pricingNote": "",
     "faqs": [
       {
         "q": "What's the difference between epoxy and polyaspartic?",
-        "a": "Epoxy is a high-build basecoat ideal for heavy industrial use. Polyaspartic is a fast-curing topcoat with superior UV stability and chemical resistance. Polyurea is a flexible, high-performance system that's excellent for areas requiring impact resistance and fast turnaround. For most residential projects, we use an epoxy or polyurethane basecoat for adhesion with a polyaspartic topcoat for durability. We recommend the right system for your specific application."
+        "a": "Epoxy is a high-build basecoat ideal for heavy industrial use. Polyaspartic is a fast-curing topcoat with superior UV stability and chemical resistance. Polyurea is a flexible, high-performance system that's excellent for areas requiring impact resistance and fast turnaround. On residential garages we install a polyurea basecoat with a polyaspartic topcoat. We recommend the right system for your specific application."
       },
       {
         "q": "Can you coat an active commercial space?",
@@ -551,7 +559,7 @@
       },
       {
         "q": "How thick is the coating?",
-        "a": "Our commercial systems range from 10-40 mils depending on use case — significantly thicker than DIY products."
+        "a": "It depends on the system and the use. Our flake system averages over 50 mils (manufacturer spec), far thicker than a DIY product. We recommend the build for your traffic at the walk-through."
       },
       {
         "q": "Is it slippery?",
@@ -559,7 +567,7 @@
       },
       {
         "q": "Can it handle forklifts?",
-        "a": "Yes. Our high-build commercial systems are spec'd for forklift traffic and heavy machinery."
+        "a": "Tell us about forklifts, carts and equipment at the walk-through, and we'll recommend the system and thickness for that traffic."
       }
     ],
     "gallery": [
@@ -607,12 +615,12 @@
       "Unlimited color and pattern combinations",
       "Heat, stain, and UV resistant",
       "Seamless, easy-to-clean surface",
-      "Half the cost of natural stone replacement"
+      "Coats over your existing countertops, no tear-out"
     ],
     "benefits": [
       {
-        "title": "Half the Cost",
-        "desc": "Get a high-end stone look at a fraction of granite or quartz pricing."
+        "title": "No Tear-Out",
+        "desc": "Get a high-end stone look by coating your existing countertops instead of replacing them."
       },
       {
         "title": "No Tear-Out",

@@ -13,9 +13,9 @@ import IrresistibleOffer from "@/components/IrresistibleOffer";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "MGP Coatings | Concrete Coatings & Epoxy Flooring, SLO County",
+  title: "Polyaspartic Garage Floor Coatings, SLO County | MGP Coatings",
   description:
-    "Premium concrete coatings, epoxy flooring, and epoxy countertops across San Luis Obispo County. Most projects completed in 1-2 days. Free estimate: (805) 952-5301.",
+    "Polyaspartic coatings for garage floors, pool decks, patios, driveways and commercial floors in San Luis Obispo County. Most installs take 1-2 days. (805) 952-5301.",
   openGraph: {
     type: "website",
     url: "https://mgpcoatings.solutions/",
@@ -41,7 +41,7 @@ export default function HomePage() {
     <>
       {/* Visually hidden h1 for SEO — visible headline is in HeroSlider */}
       <h1 className="sr-only">
-        MGP Coatings — Premium Concrete Coatings, Epoxy Flooring, and Epoxy Countertops in San Luis Obispo County, California
+        Polyaspartic Garage Floor, Pool Deck, Driveway and Commercial Floor Coatings in San Luis Obispo County, California — MGP Coatings
       </h1>
       <HeroSlider />
       <StatsBar />

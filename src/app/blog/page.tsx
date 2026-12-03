@@ -8,7 +8,7 @@ import SectionLabel from "@/components/SectionLabel";
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
-  title: "Coatings Blog | Tips, Guides & Resources | MGP Coatings",
+  title: "Coatings Blog | Tips, Guides & Resources",
   description:
     "Guides on polyaspartic garage floor coatings, pool decks, epoxy vs polyaspartic, and concrete coating costs from MGP Coatings in San Luis Obispo County.",
   keywords: [

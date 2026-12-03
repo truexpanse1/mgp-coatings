@@ -4,7 +4,7 @@ import { CheckCircle, Phone } from "lucide-react";
 import FadeIn from "@/components/FadeIn";
 
 export const metadata: Metadata = {
-  title: "Thank You | MGP Coatings",
+  title: "Thank You",
   description: "Thank you for contacting MGP Coatings. We will be in touch shortly.",
   robots: {
     index: false,

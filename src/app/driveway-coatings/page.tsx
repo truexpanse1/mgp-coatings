@@ -7,7 +7,7 @@ const service = services.find((s) => s.slug === "driveway-coatings")!;
 const PAGE_URL = "https://mgpcoatings.solutions/driveway-coatings/";
 
 export const metadata: Metadata = {
-  title: "Driveway Coatings SLO County | Hot Tire Resistant | MGP Coatings",
+  title: "Driveway Coatings SLO County | Hot Tire Resistant",
   description: service.description,
   keywords: ["driveway coatings", "polyaspartic driveway", "concrete driveway sealer", "san luis obispo", "paso robles", "atascadero", "curb appeal", "slo county"],
   openGraph: {

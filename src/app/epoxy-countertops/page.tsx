@@ -7,20 +7,20 @@ const service = services.find((s) => s.slug === "epoxy-countertops")!;
 const PAGE_URL = "https://mgpcoatings.solutions/epoxy-countertops/";
 
 export const metadata: Metadata = {
-  title: "Custom Epoxy Countertops SLO County | Granite-Look at Half the Cost | MGP Coatings",
+  title: "Custom Epoxy Countertops, SLO County",
   description: service.description,
   keywords: ["epoxy countertops", "custom countertops", "kitchen countertops", "outdoor bar top", "granite alternative", "san luis obispo", "paso robles", "atascadero", "templeton"],
   openGraph: {
     type: "website",
     url: PAGE_URL,
-    title: "Custom Epoxy Countertops SLO County | MGP Coatings",
+    title: "Custom Epoxy Countertops, SLO County | MGP Coatings",
     description: service.description,
     siteName: "MGP Coatings",
     images: [{ url: service.image, width: 1200, height: 630, alt: "Custom epoxy countertops by MGP Coatings" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom Epoxy Countertops SLO County | MGP Coatings",
+    title: "Custom Epoxy Countertops, SLO County | MGP Coatings",
     description: service.description,
     images: [service.image],
   },
