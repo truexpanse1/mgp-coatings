@@ -460,103 +460,111 @@
     "slug": "driveway-coatings",
     "title": "Driveway Coatings",
     "image": "/images/heroes/driveway.jpg",
-    "description": "Boost curb appeal and protect your driveway with professional-grade coatings that resist tire marks, oil, and weather damage. Installed across San Luis Obispo County.",
-    "audienceCallout": "For SLO County Homeowners Whose Driveway Is Killing Their Curb Appeal",
-    "hero": "Professional Driveway Coatings",
-    "heroSubtitle": "The fastest curb-appeal upgrade you can make. Most projects done in 1-2 days. Built to last.",
-    "intro": "Your driveway sets the tone for your entire property. Our industrial-strength coatings resist hot tire pickup, oil stains, and California weather — while looking incredible. This is the single fastest way to boost your home's curb appeal and signal to neighbors and buyers that your home is well maintained.",
+    "description": "Driveway painting peels under hot tires. A polyaspartic driveway coating over a polyurea base resists hot tires, oil and UV. Most driveways done in 1-2 days, San Luis Obispo County.",
+    "audienceCallout": "For SLO County Homeowners Thinking About Driveway Painting",
+    "hero": "Driveway Painting, Done Right: Polyaspartic Driveway Coatings",
+    "heroSubtitle": "A polyurea base and a UV-stable polyaspartic topcoat instead of driveway paint. Most driveways done in 1-2 days. Built to last.",
+    "intro": "If you're searching for driveway painting, you want a driveway that looks new again. Driveway paint and DIY sealers sit on top of bare concrete, and hot tires, oil and sun break them down. We install a coating system instead: diamond-grind prep, polyurea crack filler, a polyurea basecoat, decorative chip or solid color, and a polyaspartic topcoat that is UV stable and chemical resistant. It's the same industrial-grade system we put in garages, made for the street side of your home.",
     "problemHeadline": "Your Driveway Is the First Thing People See — Make It Count",
-    "problem": "Oil stains, tire marks, cracks, and faded concrete make even beautiful homes look neglected from the street. Your driveway is the first thing visitors and buyers see — and right now it's making the wrong impression.",
+    "problem": "Oil stains, tire marks, cracks and faded concrete make even beautiful homes look tired from the street. Driveway paint can cover it for a season, but it's a surface film that hot tires and sun wear through.",
     "painPoints": [
       {
         "title": "Oil Stains",
-        "desc": "Bare concrete absorbs every drop. Stains become permanent within 24 hours."
+        "desc": "Bare concrete absorbs oil and spills, and the stains set in."
       },
       {
         "title": "Hot Tire Pickup",
-        "desc": "Most coatings peel where your tires sit. Ours don't."
+        "desc": "Paint and DIY sealers commonly peel where your tires sit."
       },
       {
         "title": "Cracks Spreading",
-        "desc": "Hairline cracks become wide cracks fast in California weather."
+        "desc": "Small cracks tend to grow, and they show through paint."
       },
       {
-        "title": "Curb Appeal Killer",
-        "desc": "A faded, stained driveway can take 5-10% off your home's perceived value."
+        "title": "Faded Concrete",
+        "desc": "Sun and weather leave bare concrete looking chalky and worn."
       }
     ],
     "features": [
-      "Hot tire pickup resistant",
-      "Oil and chemical stain protection",
-      "Decorative flake and solid color options",
-      "Repairs minor cracks before coating",
-      "Significant curb appeal improvement",
-      "UV-stable — no fading or yellowing",
-      "Professional diamond grinding prep included"
+      "Polyurea basecoat + UV-stable polyaspartic topcoat",
+      "Hot-tire resistant topcoat",
+      "Chemical resistant: oil and spills wipe up",
+      "Decorative chip blends or solid colors",
+      "Cracks filled with polyurea filler before coating",
+      "Anti-slip texture available",
+      "Diamond-grinding prep included"
     ],
     "benefits": [
       {
         "title": "Curb Appeal",
-        "desc": "The single biggest visual upgrade you can make to your home's exterior."
+        "desc": "One of the biggest visual upgrades you can make to the front of your home."
       },
       {
         "title": "Hot Tire Resistant",
-        "desc": "No peeling or discoloration from hot tires."
+        "desc": "A polyaspartic topcoat over a polyurea base, built for tire contact."
       },
       {
-        "title": "Oil-Proof Surface",
-        "desc": "Spills wipe right off instead of soaking in permanently."
+        "title": "Chemical Resistant",
+        "desc": "Oil and spills wipe up instead of soaking into the concrete."
       },
       {
-        "title": "Adds Home Value",
-        "desc": "A well-maintained driveway signals a well-maintained home."
+        "title": "UV Stable",
+        "desc": "The topcoat won't yellow in Central Coast sun."
       }
     ],
     "valueStack": [],
     "valueTotal": "",
     "bonuses": [
       {
-        "title": "BONUS #1: Free Color Sample",
+        "title": "Included: On-Site Color & Finish Samples",
         "value": "",
-        "desc": "See your finish before installation with a real sample on-site."
+        "desc": "See chip blends and finishes against your home before you decide."
       },
       {
-        "title": "BONUS #2: Free Driveway Crack Repair",
+        "title": "Included: Minor Crack Repair",
         "value": "",
-        "desc": "Hairline crack repair included in every driveway project."
+        "desc": "Hairline cracks are filled with polyurea filler before coating."
       },
       {
-        "title": "BONUS #3: Workmanship Guarantee",
+        "title": "Included: Workmanship Assurance",
         "value": "",
-        "desc": "We stand behind every driveway we coat. If there's an issue, we make it right."
+        "desc": "We stand behind every driveway we coat. If there's a genuine workmanship issue, we make it right."
       }
     ],
     "guarantee": {
       "title": "The MGP Driveway Promise",
-      "body": "We stand behind every job we install. Our prep work and material selection mean your driveway is built to last. If there's an issue, we make it right."
+      "body": "We stand behind every job we install. Our prep work and material selection mean your driveway is built to last. If there's a genuine workmanship issue, we make it right."
     },
     "warning": {
       "title": "Every Day You Wait, the Damage Compounds",
-      "body": "Oil that soaks in today is a permanent stain tomorrow. Hairline cracks today become structural cracks next year. The longer you wait, the more the prep work costs and the more your home shows tired from the curb."
+      "body": "Oil that soaks in keeps spreading, and small cracks keep growing. The longer you wait, the more prep work the driveway needs before it can be coated."
     },
-    "scarcity": "We only book 3 driveway projects per week. Spring and fall fill up 4-6 weeks in advance.",
+    "scarcity": "Matt personally oversees every driveway install, so spring and fall book up. Call early.",
     "pricingNote": "",
     "faqs": [
       {
+        "q": "Is a driveway coating better than driveway painting?",
+        "a": "For most driveways, yes. Driveway paint is a thin film on top of bare concrete, so hot tires, oil and sun wear through it. A coating system adheres to a diamond-ground slab and built in layers: a polyurea basecoat, then a UV-stable, chemical-resistant polyaspartic topcoat. It costs more than paint and lasts far longer."
+      },
+      {
         "q": "Will hot tires damage the coating?",
-        "a": "No. We use polyaspartic systems specifically designed to resist hot tire pickup — unlike DIY epoxy kits."
+        "a": "Our polyaspartic topcoat over a polyurea base is built to resist hot-tire pickup, unlike DIY epoxy kits and driveway paint, which commonly peel where tires sit."
       },
       {
         "q": "Can you fix cracks in the concrete first?",
-        "a": "Yes. We repair and prep all cracks and damage before applying the coating system."
+        "a": "Yes. We fill cracks with polyurea filler and prep the slab before coating. If the concrete is badly damaged, we'll tell you honestly whether replacement makes more sense."
       },
       {
-        "q": "How long does a driveway take?",
-        "a": "Most driveways are completed in 1-2 days depending on size and condition."
+        "q": "How long does a driveway take, and when can I drive on it?",
+        "a": "Most driveways are completed in 1-2 days depending on size and condition. You can walk on it the next day; allow 5 days before driving on it."
       },
       {
         "q": "What colors are available?",
-        "a": "We offer decorative flake blends and solid colors — dozens of combinations to complement your home."
+        "a": "Decorative chip comes in 33 standard blends, and solid and custom-matched colors are available. We bring samples to your estimate."
+      },
+      {
+        "q": "How much does a driveway coating cost?",
+        "a": "It depends on square footage and the condition of the concrete, so every quote is free and done on-site. You get an exact number, not a guess."
       }
     ],
     "gallery": [
