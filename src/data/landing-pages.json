@@ -5,7 +5,7 @@
     "serviceShort": "Garage Floor",
     "leadMagnetTag": "nurture-garage",
     "ghlServiceInterest": "Garage Floor Coatings",
-    "heroImage": "/images/heroes/home.jpg",
+    "heroImage": "/images/heroes/home-1920.jpg",
     "hero": {
       "preHeadline": "SLO County Homeowners",
       "headline": "Your Showroom Garage Floor — Installed in as Little as 1 Day",
@@ -75,7 +75,7 @@
         "body": "Matt Gifford personally oversees every install — vetting your concrete, selecting the right system, and standing behind the finished work."
       },
       {
-        "title": "Simiron-Authorized Distributor",
+        "title": "Simiron Professional Systems",
         "body": "We install Simiron's professional-grade polyurea + polyaspartic systems — the same coatings spec'd for commercial and industrial floors."
       }
     ],
@@ -124,7 +124,7 @@
     "serviceShort": "Pool Deck",
     "leadMagnetTag": "nurture-pool-deck",
     "ghlServiceInterest": "Pool Deck Coatings",
-    "heroImage": "/images/heroes/pool-deck.jpg",
+    "heroImage": "/images/heroes/pool-deck-1920.jpg",
     "hero": {
       "preHeadline": "SLO County Pool Owners",
       "headline": "Safer. Cooler. Resort-Quality Pool Decks.",
@@ -243,7 +243,7 @@
     "serviceShort": "Driveway",
     "leadMagnetTag": "nurture-driveway",
     "ghlServiceInterest": "Driveway Coatings",
-    "heroImage": "/images/heroes/driveway.jpg",
+    "heroImage": "/images/heroes/driveway-1920.jpg",
     "hero": {
       "preHeadline": "SLO County Homeowners",
       "headline": "A Driveway Coating Built for Hot Tires — Done in 1-2 Days",

@@ -37,10 +37,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  // 5 blog posts (auto from data)
+  // Blog posts (auto from data); lastmod = dateModified when a post has one
   const blogPages: MetadataRoute.Sitemap = posts.map((p) => ({
     url: `${baseUrl}/blog/${p.slug}/`,
-    lastModified: new Date(p.datePublished),
+    lastModified: new Date((p as { dateModified?: string }).dateModified ?? p.datePublished),
     changeFrequency: "monthly",
     priority: 0.6,
   }));

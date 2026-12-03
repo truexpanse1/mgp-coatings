@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { preload } from "react-dom";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
@@ -10,27 +11,31 @@ import offers from "@/data/offers.json";
 const slides = [
   {
     // Commercial (Don 12-02): stock photo (Pexels 20425755, free license), so the alt stays general, never "MGP project".
-    image: "/images/heroes/commercial-hangar.jpg",
+    image: "/images/heroes/commercial-hangar-2560.jpg",
     alt: "High-gloss commercial floor coating in an aircraft hangar",
     dim: 0.35, // bright white hangar: darken so the gold headline stays readable
   },
   {
-    image: "/images/heroes/pool-deck.jpg",
+    image: "/images/heroes/pool-deck-2560.jpg",
     alt: "Premium pool deck coating across San Luis Obispo County",
   },
   {
     // Commercial (Don 12-02): stock photo (Pexels 36230779, free license), alt stays general.
-    image: "/images/heroes/commercial-warehouse.jpg",
+    image: "/images/heroes/commercial-warehouse-2560.jpg",
     alt: "Seamless commercial floor coating in a large warehouse",
     dim: 0.45, // bright back wall washed out the gold "SURFACES." (live check 12-02)
   },
   {
-    image: "/images/heroes/patio.jpg",
+    image: "/images/heroes/patio-2560.jpg",
     alt: "Beautiful patio coating for outdoor living in SLO County",
   },
 ];
 
 export default function HeroSlider() {
+  // The first slide is the homepage's largest paint (a CSS background, which
+  // the browser can't discover early). Hint it so it starts downloading with
+  // the HTML. Slides use 2560px web copies (2026-12-02; originals were 0.7-1.1 MB).
+  preload(slides[0].image, { as: "image", fetchPriority: "high" });
   const [current, setCurrent] = useState(0);
   const o = offers.current;
 

@@ -4,7 +4,7 @@ import SectionLabel from "@/components/SectionLabel";
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
-  title: "Contact MGP Coatings | Free Estimate in San Luis Obispo County",
+  title: "Contact Us | Free Estimate in San Luis Obispo County",
   description:
     "Get a free, no-obligation estimate for concrete coatings or epoxy flooring in San Luis Obispo County. Call (805) 952-5301 or submit our online form. Response within 24 hours.",
   keywords: [

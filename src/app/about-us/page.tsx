@@ -6,7 +6,7 @@ import SectionLabel from "@/components/SectionLabel";
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
-  title: "About Matt Gifford | Owner of MGP Coatings, SLO County",
+  title: "About Matt Gifford, Owner | SLO County Concrete Coatings",
   description:
     "Meet Matt Gifford, owner of MGP Coatings: polyaspartic and polyurea concrete coatings across San Luis Obispo County. Licensed since 2019 and insured. CA License #1061424.",
   keywords: [

@@ -59,16 +59,20 @@ export function LocalBusinessJsonLd() {
       jobTitle: "Owner",
       description: "Owner of MGP Coatings; qualifying individual on CA License #1061424.",
     },
+    // Matches the Google Business Profile and the CSLB license record (2026-12-02).
     address: {
       "@type": "PostalAddress",
-      addressLocality: "San Luis Obispo",
+      streetAddress: "8810 El Camino Real",
+      addressLocality: "Atascadero",
       addressRegion: "CA",
+      postalCode: "93422",
       addressCountry: "US",
     },
+    // Decoded from the Google Business Profile plus code F8CW+FH Atascadero.
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 35.2828,
-      longitude: -120.6596,
+      latitude: 35.4712,
+      longitude: -120.6533,
     },
     areaServed: [
       { "@type": "City", name: "San Luis Obispo", "@id": "https://www.wikidata.org/wiki/Q486868" },
@@ -297,8 +301,10 @@ export function ServiceJsonLd({
       telephone: "+1-805-952-5301",
       address: {
         "@type": "PostalAddress",
-        addressLocality: "San Luis Obispo",
+        streetAddress: "8810 El Camino Real",
+        addressLocality: "Atascadero",
         addressRegion: "CA",
+        postalCode: "93422",
         addressCountry: "US",
       },
     },

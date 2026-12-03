@@ -11,9 +11,10 @@ import Partners from "@/components/Partners";
 import CTASection from "@/components/CTASection";
 import IrresistibleOffer from "@/components/IrresistibleOffer";
 import RelatedLinks from "@/components/RelatedLinks";
+import HomeFAQ from "@/components/HomeFAQ";
 
 export const metadata: Metadata = {
-  title: "Polyaspartic Garage Floor Coatings, SLO County | MGP Coatings",
+  title: "Polyaspartic Floor Coatings, San Luis Obispo County | MGP Coatings",
   description:
     "Polyaspartic coatings for garage floors, pool decks, patios, driveways and commercial floors in San Luis Obispo County. Most installs take 1-2 days. (805) 952-5301.",
   openGraph: {
@@ -53,6 +54,7 @@ export default function HomePage() {
       <GalleryPreview />
       <Reviews />
       <Partners />
+      <HomeFAQ />
       <CTASection />
       <RelatedLinks />
     </>

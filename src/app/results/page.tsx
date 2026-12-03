@@ -5,7 +5,7 @@ import CTASection from "@/components/CTASection";
 import GalleryGrid from "@/components/GalleryGrid";
 
 export const metadata: Metadata = {
-  title: "Project Gallery | See Real MGP Coatings Work in SLO County",
+  title: "Project Gallery | Real Coating Work in SLO County",
   description:
     "Browse our gallery of completed concrete coating, epoxy flooring, and epoxy countertop projects across San Luis Obispo County. Real results from real projects — garages, pool decks, patios, driveways, and more.",
   keywords: [
