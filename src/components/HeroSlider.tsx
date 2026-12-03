@@ -9,16 +9,18 @@ import offers from "@/data/offers.json";
 
 const slides = [
   {
-    image: "/images/heroes/driveway.jpg",
-    alt: "Premium driveway coating by MGP Coatings",
+    // Commercial (Don 12-02): stock photo (Pexels 20425755, free license), so the alt stays general, never "MGP project".
+    image: "/images/heroes/commercial-hangar.jpg",
+    alt: "High-gloss commercial floor coating in an aircraft hangar",
   },
   {
     image: "/images/heroes/pool-deck.jpg",
     alt: "Premium pool deck coating across San Luis Obispo County",
   },
   {
-    image: "/images/heroes/driveway-alt.jpg",
-    alt: "Luxury driveway coating by MGP Coatings",
+    // Commercial (Don 12-02): stock photo (Pexels 36230779, free license), alt stays general.
+    image: "/images/heroes/commercial-warehouse.jpg",
+    alt: "Seamless commercial floor coating in a large warehouse",
   },
   {
     image: "/images/heroes/patio.jpg",
