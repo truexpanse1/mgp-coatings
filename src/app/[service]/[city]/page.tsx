@@ -40,9 +40,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const isGarage = service.slug === "garage-floor-coatings";
   // Garage pages lead with "polyaspartic" (rising search term; MGP's verified
   // system is a polyurea base with a polyaspartic topcoat).
-  const title = `${isGarage ? "Polyaspartic " : ""}${service.title} in ${city.name}, CA | MGP Coatings`;
+  const title = `${isGarage ? "Epoxy & Polyurea " : ""}${service.title} in ${city.name}, CA | MGP Coatings`;
   const description = isGarage
-    ? `Polyaspartic garage floor coatings in ${city.name}: polyurea base, polyaspartic topcoat, most installs in 1 day. Licensed CA #1061424. Free on-site estimate: (805) 952-5301.`
+    ? `Epoxy and polyurea garage floor coatings in ${city.name}, with a polyaspartic topcoat: most installs in 1 day. Licensed CA #1061424. Free on-site estimate: (805) 952-5301.`
     : `${service.title} for ${city.name} homes and businesses, installed by an owner-run SLO County crew. Licensed CA #1061424. Free on-site estimate: (805) 952-5301.`;
 
   const pageUrl = `https://mgpcoatings.solutions/${serviceSlug}/${citySlug}/`;

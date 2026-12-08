@@ -12,7 +12,7 @@ const service = services.find((s) => s.slug === "commercial-floor-coatings")!;
 const PAGE_URL = "https://mgpcoatings.solutions/commercial-floor-coatings/";
 
 export const metadata: Metadata = {
-  title: "Commercial Floor Coatings San Luis Obispo | Polyaspartic",
+  title: "Commercial Floor Coatings San Luis Obispo | Epoxy & Polyurea",
   description: service.description,
   keywords: [
     "commercial floor coating san luis obispo",

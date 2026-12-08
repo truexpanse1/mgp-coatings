@@ -44,7 +44,7 @@ export function LocalBusinessJsonLd() {
     alternateName: "MGP Coatings",
     legalName: "Gifford Matt Painting LLC",
     description:
-      "Polyaspartic and polyurea concrete coatings for garage floors, pool decks, patios, driveways and commercial floors across San Luis Obispo County. Polyurea base with a polyaspartic topcoat. Most projects completed in 1-2 days. Family owned; CSLB license issued 2019.",
+      "Epoxy and polyurea concrete coatings for garage floors, pool decks, patios, driveways and commercial floors across San Luis Obispo County. Polyurea base with a polyaspartic topcoat. Most projects completed in 1-2 days. Family owned; CSLB license issued 2019.",
     slogan: "Transforming Surfaces.",
     url: SITE_URL,
     telephone: "+1-805-952-5301",
@@ -90,7 +90,7 @@ export function LocalBusinessJsonLd() {
     knowsAbout: [
       "Concrete Coatings",
       "Epoxy Flooring",
-      "Polyaspartic Coatings",
+      "Epoxy & Polyurea Coatings",
       "Garage Floor Coatings",
       "Commercial Floor Coatings",
       "Pool Deck Coatings",

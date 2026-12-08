@@ -7,20 +7,20 @@ const service = services.find((s) => s.slug === "epoxy-flooring")!;
 const PAGE_URL = "https://mgpcoatings.solutions/epoxy-flooring/";
 
 export const metadata: Metadata = {
-  title: "Epoxy & Polyaspartic Floor Coatings, SLO County",
+  title: "Epoxy & Polyurea Floor Coatings, SLO County",
   description: service.description,
   keywords: ["epoxy flooring", "commercial epoxy", "industrial flooring", "warehouse floor", "san luis obispo", "paso robles", "metallic epoxy", "polyurea flooring", "slo county"],
   openGraph: {
     type: "website",
     url: PAGE_URL,
-    title: "Epoxy & Polyaspartic Floor Coatings, SLO County | MGP Coatings",
+    title: "Epoxy & Polyurea Floor Coatings, SLO County | MGP Coatings",
     description: service.description,
     siteName: "MGP Coatings",
     images: [{ url: service.image, width: 1200, height: 630, alt: "Epoxy flooring by MGP Coatings" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Epoxy & Polyaspartic Floor Coatings, SLO County | MGP Coatings",
+    title: "Epoxy & Polyurea Floor Coatings, SLO County | MGP Coatings",
     description: service.description,
     images: [service.image],
   },
