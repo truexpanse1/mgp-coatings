@@ -14,22 +14,22 @@ import RelatedLinks from "@/components/RelatedLinks";
 import HomeFAQ from "@/components/HomeFAQ";
 
 export const metadata: Metadata = {
-  title: "Polyaspartic Floor Coatings, San Luis Obispo County | MGP Coatings",
+  title: "Epoxy & Polyurea Floor Coatings, San Luis Obispo County | MGP Coatings",
   description:
-    "Polyaspartic coatings for garage floors, pool decks, patios, driveways and commercial floors in San Luis Obispo County. Most installs take 1-2 days. (805) 952-5301.",
+    "Epoxy and polyurea coatings with a polyaspartic topcoat for garage floors, pool decks, patios, driveways and commercial floors in San Luis Obispo County. Most installs take 1-2 days. (805) 952-5301.",
   openGraph: {
     type: "website",
     url: "https://mgpcoatings.solutions/",
     title: "MGP Coatings | Premium Concrete Coatings in SLO County",
     description:
-      "Polyaspartic garage floors, pool decks, patios, driveways and commercial floors. CA License #1061424. Free on-site estimate. Call (805) 952-5301.",
+      "Epoxy and polyurea garage floors, pool decks, patios, driveways and commercial floors. CA License #1061424. Free on-site estimate. Call (805) 952-5301.",
     siteName: "MGP Coatings",
     images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "MGP Coatings — Premium Concrete Coatings in SLO County" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "MGP Coatings | Premium Concrete Coatings in SLO County",
-    description: "Polyaspartic garage floors, pool decks, patios, driveways and commercial floors in SLO County.",
+    description: "Epoxy and polyurea garage floors, pool decks, patios, driveways and commercial floors in SLO County.",
     images: ["/images/og-image.jpg"],
   },
   alternates: {
@@ -42,7 +42,7 @@ export default function HomePage() {
     <>
       {/* Visually hidden h1 for SEO — visible headline is in HeroSlider */}
       <h1 className="sr-only">
-        Polyaspartic Garage Floor, Pool Deck, Driveway and Commercial Floor Coatings in San Luis Obispo County, California — MGP Coatings
+        Epoxy and Polyurea Garage Floor, Pool Deck, Driveway and Commercial Floor Coatings in San Luis Obispo County, California — MGP Coatings
       </h1>
       <HeroSlider />
       <StatsBar />

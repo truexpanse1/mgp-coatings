@@ -125,7 +125,7 @@ export default function HeroSlider() {
                 transition={{ delay: 0.8, duration: 0.8 }}
                 className="text-cream/85 mt-4 text-base md:text-lg max-w-xl mx-auto md:mx-0"
               >
-                <span className="text-gold font-bold">{o.headline}</span> — polyaspartic floor coatings for garages, pool decks, patios and{" "}
+                <span className="text-gold font-bold">{o.headline}</span> — epoxy and polyurea floor coatings for garages, pool decks, patios and{" "}
                 <Link href="/commercial-floor-coatings/" className="text-gold underline underline-offset-4 hover:text-gold/80">
                   commercial floors
                 </Link>{" "}

@@ -7,20 +7,20 @@ const service = services.find((s) => s.slug === "garage-floor-coatings")!;
 const PAGE_URL = "https://mgpcoatings.solutions/garage-floor-coatings/";
 
 export const metadata: Metadata = {
-  title: "Polyaspartic Garage Floor Coatings, SLO County",
+  title: "Epoxy & Polyurea Garage Floor Coatings, SLO County",
   description: service.description,
   keywords: ["garage floor coatings", "epoxy garage floor", "polyaspartic", "polyurea garage coating", "san luis obispo", "paso robles", "atascadero", "metallic epoxy", "slo county"],
   openGraph: {
     type: "website",
     url: PAGE_URL,
-    title: "Polyaspartic Garage Floor Coatings, SLO County | MGP Coatings",
+    title: "Epoxy & Polyurea Garage Floor Coatings, SLO County | MGP Coatings",
     description: service.description,
     siteName: "MGP Coatings",
     images: [{ url: service.image, width: 1200, height: 630, alt: "Garage floor coatings by MGP Coatings" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Polyaspartic Garage Floor Coatings, SLO County | MGP Coatings",
+    title: "Epoxy & Polyurea Garage Floor Coatings, SLO County | MGP Coatings",
     description: service.description,
     images: [service.image],
   },
