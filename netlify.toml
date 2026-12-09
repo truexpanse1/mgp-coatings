@@ -9,6 +9,14 @@
   directory = "netlify/functions"
   node_bundler = "esbuild"
 
+# RSS feed (2026-12-09): static export writes out/rss.xml; serve it as RSS,
+# and keep it fresh so new posts reach subscribers after each deploy.
+[[headers]]
+  for = "/rss.xml"
+  [headers.values]
+    Content-Type = "application/rss+xml; charset=utf-8"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
 # Image cache — long-lived immutable
 [[headers]]
   for = "/images/*"

@@ -122,6 +122,13 @@ export default function RootLayout({
         <WebSiteJsonLd />
         <OrganizationJsonLd />
         <AnalyticsHead />
+        {/* RSS autodiscovery (2026-12-09) so feed readers and directory tools find /rss.xml */}
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="MGP Coatings Blog"
+          href="https://mgpcoatings.solutions/rss.xml"
+        />
       </head>
       <body className="font-inter antialiased bg-primary text-cream">
         <AnalyticsNoScript />
