@@ -167,8 +167,11 @@ export default function Footer() {
       <div className="border-t border-white/5">
         <div className="max-w-site mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-muted/60 text-xs">
-            License #1061424 &middot; &copy; {new Date().getFullYear()} MGP Coatings
-            LLC. All rights reserved.
+            License #1061424 &middot; &copy; {new Date().getFullYear()} MGP Coatings.
+            All rights reserved. &middot;{" "}
+            <a href="/privacy-policy/" className="hover:text-gold transition-colors underline">
+              Privacy Policy
+            </a>
           </p>
           <p className="text-muted/40 text-xs">
             Built by{" "}

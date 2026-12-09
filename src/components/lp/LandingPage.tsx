@@ -433,6 +433,10 @@ export default function LandingPage({ data }: { data: LandingPageData }) {
             <Link href="/" className="hover:text-gold">
               Full Site
             </Link>
+            {" "}·{" "}
+            <Link href="/privacy-policy/" className="hover:text-gold">
+              Privacy Policy
+            </Link>
           </p>
         </div>
       </footer>

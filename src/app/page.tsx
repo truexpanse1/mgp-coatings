@@ -14,9 +14,9 @@ import RelatedLinks from "@/components/RelatedLinks";
 import HomeFAQ from "@/components/HomeFAQ";
 
 export const metadata: Metadata = {
-  title: "Epoxy & Polyurea Floor Coatings, San Luis Obispo County | MGP Coatings",
+  title: "Garage Floor Coating, San Luis Obispo County | MGP Coatings",
   description:
-    "Epoxy and polyurea coatings with a polyaspartic topcoat for garage floors, pool decks, patios, driveways and commercial floors in San Luis Obispo County. Most installs take 1-2 days. (805) 952-5301.",
+    "Garage floor coatings in San Luis Obispo County: epoxy and polyurea with a polyaspartic topcoat. Also pool decks, patios, driveways and commercial floors.",
   openGraph: {
     type: "website",
     url: "https://mgpcoatings.solutions/",

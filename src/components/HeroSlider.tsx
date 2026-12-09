@@ -110,7 +110,8 @@ export default function HeroSlider() {
                 {o.expiresLabel}
               </motion.div>
 
-              <motion.h1
+              {/* Slogan, not a heading: the page's one h1 is the keyword h1 in page.tsx */}
+              <motion.p
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.6, duration: 0.8 }}
@@ -118,7 +119,7 @@ export default function HeroSlider() {
               >
                 Transforming<br />
                 <span className="text-gold">Surfaces.</span>
-              </motion.h1>
+              </motion.p>
               <motion.p
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
